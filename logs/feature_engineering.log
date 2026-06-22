@@ -1,0 +1,507 @@
+2026-06-22 14:06:33,183 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:06:33,190 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:06:54,457 - INFO - FeatureEngineer initialized
+2026-06-22 14:06:56,573 - INFO - Starting feature engineering
+2026-06-22 14:06:56,594 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:06:56,594 - INFO - Completed feature engineering
+2026-06-22 14:06:56,594 - INFO - Starting feature engineering
+2026-06-22 14:06:56,599 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:06:56,599 - INFO - Completed feature engineering
+2026-06-22 14:08:08,870 - INFO - Starting feature engineering
+2026-06-22 14:08:08,886 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:08:08,886 - INFO - Completed feature engineering
+2026-06-22 14:08:08,886 - INFO - Starting feature engineering
+2026-06-22 14:08:08,891 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:08:08,891 - INFO - Completed feature engineering
+2026-06-22 14:09:09,091 - INFO - Checking skewness for numeric features
+2026-06-22 14:12:48,181 - INFO - Starting feature engineering
+2026-06-22 14:12:48,196 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:12:48,197 - INFO - Completed feature engineering
+2026-06-22 14:12:48,197 - INFO - Starting feature engineering
+2026-06-22 14:12:48,201 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:12:48,201 - INFO - Completed feature engineering
+2026-06-22 14:13:06,058 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:13:06,060 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:13:06,081 - INFO - FeatureEngineer initialized
+2026-06-22 14:13:07,292 - INFO - Starting feature engineering
+2026-06-22 14:13:07,292 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:13:07,293 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:13:07,295 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:13:07,295 - INFO - Computed price per year as price / age
+2026-06-22 14:13:07,304 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:13:07,304 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:13:07,304 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:13:07,304 - INFO - Completed feature engineering
+2026-06-22 14:13:07,304 - INFO - Starting feature engineering
+2026-06-22 14:13:07,304 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:13:07,304 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:13:07,305 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:13:07,305 - INFO - Computed price per year as price / age
+2026-06-22 14:13:07,308 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:13:07,308 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:13:07,308 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:13:07,308 - INFO - Completed feature engineering
+2026-06-22 14:13:36,747 - INFO - Checking skewness for numeric features
+2026-06-22 14:13:36,748 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:13:36,752 - INFO - Skewness summary (top 5):
+is_diesel         7.189807
+price_per_year    2.906801
+trim              2.207470
+is_manual         2.107902
+price             1.922172
+2026-06-22 14:14:11,508 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:14:11,509 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:14:11,511 - INFO - Found 6 skewed numeric features above threshold: ['is_diesel', 'price_per_year', 'is_manual', 'price', 'age', 'is_automatic']
+2026-06-22 14:14:28,278 - INFO - Checking skewness for numeric features
+2026-06-22 14:14:28,281 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:14:28,286 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:18:02,149 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:18:02,152 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:18:02,157 - INFO - Found 6 skewed numeric features above threshold: ['is_diesel', 'price_per_year', 'is_manual', 'price', 'age', 'is_automatic']
+2026-06-22 14:18:25,149 - INFO - Checking skewness for numeric features
+2026-06-22 14:18:25,150 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:18:25,152 - INFO - Skewness summary (top 5):
+is_diesel         7.189807
+price_per_year    2.906801
+trim              2.207470
+is_manual         2.107902
+price             1.922172
+2026-06-22 14:20:38,462 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:20:38,473 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:20:38,480 - INFO - Found 7 skewed numeric features above threshold: ['is_diesel', 'description', 'is_manual', 'price_per_year', 'price', 'is_automatic', 'age']
+2026-06-22 14:21:38,233 - INFO - Checking skewness for numeric features
+2026-06-22 14:21:38,237 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:21:38,241 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:21:58,061 - INFO - Checking skewness for numeric features
+2026-06-22 14:21:58,062 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:21:58,065 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:22:05,314 - INFO - Checking skewness for numeric features
+2026-06-22 14:22:05,317 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:22:05,319 - INFO - Skewness summary (top 5):
+is_diesel      7.189807
+trim           2.207470
+is_manual      2.107902
+description    1.873290
+is_petrol      1.046991
+2026-06-22 14:30:29,865 - INFO - Checking skewness for numeric features
+2026-06-22 14:30:29,869 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:30:29,878 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:31:48,414 - INFO - Starting Lasso feature selection
+2026-06-22 14:31:48,416 - INFO - Lasso selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:31:48,419 - INFO - Scaled numeric features for Lasso feature selection
+2026-06-22 14:34:28,011 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:34:28,013 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:34:28,033 - INFO - FeatureEngineer initialized
+2026-06-22 14:34:28,036 - INFO - Starting feature engineering
+2026-06-22 14:34:28,036 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:34:28,037 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:34:28,039 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:34:28,039 - INFO - Computed price per year as price / age
+2026-06-22 14:34:28,046 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:34:28,046 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:34:28,046 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:34:28,046 - INFO - Completed feature engineering
+2026-06-22 14:34:28,046 - INFO - Starting feature engineering
+2026-06-22 14:34:28,046 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:34:28,047 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:34:28,047 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:34:28,047 - INFO - Computed price per year as price / age
+2026-06-22 14:34:28,049 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:34:28,049 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:34:28,049 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:34:28,049 - INFO - Completed feature engineering
+2026-06-22 14:34:28,135 - INFO - Checking skewness for numeric features
+2026-06-22 14:34:28,137 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:34:28,138 - INFO - Skewness summary (top 5):
+is_diesel         7.189807
+price_per_year    2.906801
+trim              2.207470
+is_manual         2.107902
+price             1.922172
+2026-06-22 14:34:28,144 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:34:28,145 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:34:28,145 - INFO - Found 6 skewed numeric features above threshold: ['is_diesel', 'price_per_year', 'is_manual', 'price', 'age', 'is_automatic']
+2026-06-22 14:34:28,159 - INFO - Checking skewness for numeric features
+2026-06-22 14:34:28,159 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:34:28,160 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:34:28,255 - INFO - Starting Lasso feature selection
+2026-06-22 14:34:28,255 - INFO - Lasso selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:35:19,042 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:35:19,043 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:35:19,062 - INFO - FeatureEngineer initialized
+2026-06-22 14:35:19,066 - INFO - Starting feature engineering
+2026-06-22 14:35:19,066 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:35:19,067 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:35:19,067 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:35:19,068 - INFO - Computed price per year as price / age
+2026-06-22 14:35:19,073 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:35:19,073 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:35:19,073 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:35:19,073 - INFO - Completed feature engineering
+2026-06-22 14:35:19,073 - INFO - Starting feature engineering
+2026-06-22 14:35:19,073 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:35:19,073 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:35:19,074 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:35:19,074 - INFO - Computed price per year as price / age
+2026-06-22 14:35:19,076 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:35:19,076 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:35:19,076 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:35:19,076 - INFO - Completed feature engineering
+2026-06-22 14:35:19,160 - INFO - Checking skewness for numeric features
+2026-06-22 14:35:19,162 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:35:19,164 - INFO - Skewness summary (top 5):
+is_diesel         7.189807
+price_per_year    2.906801
+trim              2.207470
+is_manual         2.107902
+price             1.922172
+2026-06-22 14:35:19,177 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:35:19,179 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:35:19,180 - INFO - Found 6 skewed numeric features above threshold: ['is_diesel', 'price_per_year', 'is_manual', 'price', 'age', 'is_automatic']
+2026-06-22 14:35:19,200 - INFO - Checking skewness for numeric features
+2026-06-22 14:35:19,202 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:35:19,203 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:35:19,252 - INFO - Starting Lasso feature selection
+2026-06-22 14:35:19,253 - INFO - Lasso selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:36:58,462 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:36:58,465 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:36:58,465 - INFO - FeatureEngineer initialized
+2026-06-22 14:36:58,469 - INFO - Starting feature engineering
+2026-06-22 14:36:58,469 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:36:58,469 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:36:58,469 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:36:58,470 - INFO - Computed price per year as price / age
+2026-06-22 14:36:58,475 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:36:58,475 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:36:58,475 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:36:58,475 - INFO - Completed feature engineering
+2026-06-22 14:36:58,475 - INFO - Starting feature engineering
+2026-06-22 14:36:58,475 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:36:58,475 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:36:58,476 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:36:58,476 - INFO - Computed price per year as price / age
+2026-06-22 14:36:58,478 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:36:58,478 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:36:58,478 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:36:58,478 - INFO - Completed feature engineering
+2026-06-22 14:36:58,561 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:36:58,561 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:36:58,562 - INFO - Found 6 skewed numeric features above threshold: ['is_diesel', 'price_per_year', 'is_manual', 'price', 'age', 'is_automatic']
+2026-06-22 14:36:58,584 - INFO - Starting Lasso feature selection
+2026-06-22 14:36:58,584 - INFO - Lasso selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:37:43,277 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:37:43,279 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:37:43,279 - INFO - FeatureEngineer initialized
+2026-06-22 14:37:43,283 - INFO - Starting feature engineering
+2026-06-22 14:37:43,283 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:37:43,283 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:37:43,283 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:37:43,283 - INFO - Computed price per year as price / age
+2026-06-22 14:37:43,289 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:37:43,289 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:37:43,289 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:37:43,289 - INFO - Completed feature engineering
+2026-06-22 14:37:43,289 - INFO - Starting feature engineering
+2026-06-22 14:37:43,289 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:37:43,289 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:37:43,289 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:37:43,290 - INFO - Computed price per year as price / age
+2026-06-22 14:37:43,291 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:37:43,291 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:37:43,291 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:37:43,291 - INFO - Completed feature engineering
+2026-06-22 14:37:43,388 - INFO - Starting Lasso feature selection
+2026-06-22 14:37:43,389 - INFO - Lasso selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:38:05,965 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:38:05,966 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:38:05,967 - INFO - FeatureEngineer initialized
+2026-06-22 14:38:05,971 - INFO - Starting feature engineering
+2026-06-22 14:38:05,971 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:38:05,971 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:38:05,972 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:38:05,972 - INFO - Computed price per year as price / age
+2026-06-22 14:38:05,978 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:38:05,978 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:38:05,978 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:38:05,978 - INFO - Completed feature engineering
+2026-06-22 14:38:05,978 - INFO - Starting feature engineering
+2026-06-22 14:38:05,978 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:38:05,978 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:38:05,978 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:38:05,979 - INFO - Computed price per year as price / age
+2026-06-22 14:38:05,980 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:38:05,980 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:38:05,980 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:38:05,980 - INFO - Completed feature engineering
+2026-06-22 14:40:44,818 - INFO - Starting Lasso feature selection
+2026-06-22 14:40:44,824 - INFO - Lasso selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:45:37,842 - INFO - Starting RandomForest feature importance selection
+2026-06-22 14:45:37,852 - INFO - RandomForest selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:45:37,986 - INFO - RandomForest classifier trained
+2026-06-22 14:45:37,989 - INFO - Computed feature importances for 13 features
+2026-06-22 14:45:37,990 - INFO - Top 10 feature importances:
+price             0.188552
+price_per_year    0.181491
+model             0.142046
+is_petrol         0.122158
+description       0.103564
+age               0.087709
+year              0.086438
+place             0.031386
+trim              0.019298
+is_automatic      0.012150
+2026-06-22 14:45:37,990 - INFO - Top features for tree models: ['price', 'price_per_year', 'model', 'is_petrol', 'description', 'age', 'year', 'place', 'trim', 'is_automatic']
+2026-06-22 14:45:37,991 - INFO - Reduced train/test to selected RandomForest features: 10 features
+2026-06-22 14:46:34,598 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 14:46:46,692 - INFO - Starting RandomForest feature importance selection
+2026-06-22 14:46:46,695 - INFO - RandomForest selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:46:46,825 - INFO - RandomForest classifier trained
+2026-06-22 14:46:46,828 - INFO - Computed feature importances for 13 features
+2026-06-22 14:46:46,829 - INFO - Top 10 feature importances:
+price             0.188552
+price_per_year    0.181491
+model             0.142046
+is_petrol         0.122158
+description       0.103564
+age               0.087709
+year              0.086438
+place             0.031386
+trim              0.019298
+is_automatic      0.012150
+2026-06-22 14:46:46,829 - INFO - Top features for tree models: ['price', 'price_per_year', 'model', 'is_petrol', 'description', 'age', 'year', 'place', 'trim', 'is_automatic']
+2026-06-22 14:46:46,830 - INFO - Reduced train/test to selected RandomForest features: 10 features
+2026-06-22 14:46:47,724 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 14:46:48,468 - INFO - Starting training for all models
+2026-06-22 14:46:48,492 - INFO - Trained model: LogisticRegression
+2026-06-22 14:46:48,499 - INFO - Trained model: DecisionTree
+2026-06-22 14:46:48,522 - INFO - Trained model: OnevsOne
+2026-06-22 14:46:48,539 - INFO - Trained model: OnevsRest
+2026-06-22 14:46:48,539 - INFO - Completed training for all models
+2026-06-22 14:47:02,490 - INFO - Selecting best model based on accuracy
+2026-06-22 14:48:35,843 - INFO - Selecting best model based on accuracy
+2026-06-22 14:49:13,336 - INFO - Selecting best model based on accuracy
+2026-06-22 14:49:13,354 - INFO - Model LogisticRegression accuracy: 0.7467
+2026-06-22 14:49:13,362 - INFO - Classification report for LogisticRegression:
+              precision    recall  f1-score   support
+
+         BYD       0.95      0.82      0.88        66
+   Chevrolet       0.72      0.61      0.66        56
+      Daewoo       0.87      0.89      0.88        65
+     Hyundai       0.75      0.56      0.64        64
+         Kia       0.52      0.86      0.65        49
+
+    accuracy                           0.75       300
+   macro avg       0.76      0.75      0.74       300
+weighted avg       0.78      0.75      0.75       300
+
+2026-06-22 14:49:13,366 - INFO - Model DecisionTree accuracy: 0.8667
+2026-06-22 14:49:13,371 - INFO - Classification report for DecisionTree:
+              precision    recall  f1-score   support
+
+         BYD       0.98      0.83      0.90        66
+   Chevrolet       0.82      0.80      0.81        56
+      Daewoo       0.92      0.89      0.91        65
+     Hyundai       0.90      0.89      0.90        64
+         Kia       0.71      0.92      0.80        49
+
+    accuracy                           0.87       300
+   macro avg       0.87      0.87      0.86       300
+weighted avg       0.88      0.87      0.87       300
+
+2026-06-22 14:49:13,375 - INFO - Model OnevsOne accuracy: 0.7600
+2026-06-22 14:49:13,379 - INFO - Classification report for OnevsOne:
+              precision    recall  f1-score   support
+
+         BYD       0.93      0.83      0.88        66
+   Chevrolet       0.77      0.61      0.68        56
+      Daewoo       0.86      0.92      0.89        65
+     Hyundai       0.75      0.61      0.67        64
+         Kia       0.53      0.82      0.65        49
+
+    accuracy                           0.76       300
+   macro avg       0.77      0.76      0.75       300
+weighted avg       0.78      0.76      0.76       300
+
+2026-06-22 14:49:13,382 - INFO - Model OnevsRest accuracy: 0.7467
+2026-06-22 14:49:13,387 - INFO - Classification report for OnevsRest:
+              precision    recall  f1-score   support
+
+         BYD       0.95      0.88      0.91        66
+   Chevrolet       0.66      0.55      0.60        56
+      Daewoo       0.83      0.89      0.86        65
+     Hyundai       0.75      0.56      0.64        64
+         Kia       0.55      0.84      0.67        49
+
+    accuracy                           0.75       300
+   macro avg       0.75      0.74      0.74       300
+weighted avg       0.76      0.75      0.75       300
+
+2026-06-22 14:49:13,387 - INFO - Best model selected: DecisionTree with accuracy 0.8667
+2026-06-22 14:49:13,390 - INFO - Saved best model to models/baseline/DecisionTree.joblib
+2026-06-22 14:51:08,567 - INFO - Selecting best model based on accuracy
+2026-06-22 14:51:08,589 - INFO - Model LogisticRegression accuracy: 0.7467
+2026-06-22 14:51:08,595 - INFO - Classification report for LogisticRegression:
+              precision    recall  f1-score   support
+
+         BYD       0.95      0.82      0.88        66
+   Chevrolet       0.72      0.61      0.66        56
+      Daewoo       0.87      0.89      0.88        65
+     Hyundai       0.75      0.56      0.64        64
+         Kia       0.52      0.86      0.65        49
+
+    accuracy                           0.75       300
+   macro avg       0.76      0.75      0.74       300
+weighted avg       0.78      0.75      0.75       300
+
+2026-06-22 14:51:08,597 - INFO - Model DecisionTree accuracy: 0.8667
+2026-06-22 14:51:08,603 - INFO - Classification report for DecisionTree:
+              precision    recall  f1-score   support
+
+         BYD       0.98      0.83      0.90        66
+   Chevrolet       0.82      0.80      0.81        56
+      Daewoo       0.92      0.89      0.91        65
+     Hyundai       0.90      0.89      0.90        64
+         Kia       0.71      0.92      0.80        49
+
+    accuracy                           0.87       300
+   macro avg       0.87      0.87      0.86       300
+weighted avg       0.88      0.87      0.87       300
+
+2026-06-22 14:51:08,606 - INFO - Model OnevsOne accuracy: 0.7600
+2026-06-22 14:51:08,609 - INFO - Classification report for OnevsOne:
+              precision    recall  f1-score   support
+
+         BYD       0.93      0.83      0.88        66
+   Chevrolet       0.77      0.61      0.68        56
+      Daewoo       0.86      0.92      0.89        65
+     Hyundai       0.75      0.61      0.67        64
+         Kia       0.53      0.82      0.65        49
+
+    accuracy                           0.76       300
+   macro avg       0.77      0.76      0.75       300
+weighted avg       0.78      0.76      0.76       300
+
+2026-06-22 14:51:08,612 - INFO - Model OnevsRest accuracy: 0.7467
+2026-06-22 14:51:08,615 - INFO - Classification report for OnevsRest:
+              precision    recall  f1-score   support
+
+         BYD       0.95      0.88      0.91        66
+   Chevrolet       0.66      0.55      0.60        56
+      Daewoo       0.83      0.89      0.86        65
+     Hyundai       0.75      0.56      0.64        64
+         Kia       0.55      0.84      0.67        49
+
+    accuracy                           0.75       300
+   macro avg       0.75      0.74      0.74       300
+weighted avg       0.76      0.75      0.75       300
+
+2026-06-22 14:51:08,615 - INFO - Best model selected: DecisionTree with accuracy 0.8667
+2026-06-22 14:51:08,620 - INFO - Saved best model to ../models/engineered/DecisionTree.joblib
+2026-06-22 14:55:06,462 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:55:06,463 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:55:06,482 - INFO - FeatureEngineer initialized
+2026-06-22 14:55:06,485 - INFO - Starting feature engineering
+2026-06-22 14:55:06,485 - INFO - Input dataframe shape: (1200, 6)
+2026-06-22 14:55:06,486 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:55:06,486 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 294
+2026-06-22 14:55:06,487 - INFO - Computed price per year as price / age
+2026-06-22 14:55:06,493 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:55:06,493 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:55:06,493 - INFO - Output dataframe shape: (1200, 13)
+2026-06-22 14:55:06,493 - INFO - Completed feature engineering
+2026-06-22 14:55:06,493 - INFO - Starting feature engineering
+2026-06-22 14:55:06,493 - INFO - Input dataframe shape: (300, 6)
+2026-06-22 14:55:06,493 - INFO - Using current_year=2026 for age calculation
+2026-06-22 14:55:06,494 - INFO - Computed age and replaced invalid/missing ages. age=1 count: 84
+2026-06-22 14:55:06,494 - INFO - Computed price per year as price / age
+2026-06-22 14:55:06,496 - INFO - Computed indicator flags from description and place text
+2026-06-22 14:55:06,496 - INFO - Added engineered features: ['age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:55:06,496 - INFO - Output dataframe shape: (300, 13)
+2026-06-22 14:55:06,496 - INFO - Completed feature engineering
+2026-06-22 14:55:06,586 - INFO - Checking skewness for numeric features
+2026-06-22 14:55:06,588 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:55:06,590 - INFO - Skewness summary (top 5):
+is_diesel         7.189807
+price_per_year    2.906801
+trim              2.207470
+is_manual         2.107902
+price             1.922172
+2026-06-22 14:55:06,595 - INFO - Checking skewness with threshold 0.75
+2026-06-22 14:55:06,596 - INFO - Numeric feature count for skewness check: 13
+2026-06-22 14:55:06,596 - INFO - Found 6 skewed numeric features above threshold: ['is_diesel', 'price_per_year', 'is_manual', 'price', 'age', 'is_automatic']
+2026-06-22 14:55:06,610 - INFO - Checking skewness for numeric features
+2026-06-22 14:55:06,611 - INFO - Numeric columns found for skewness check: ['model', 'trim', 'price', 'year', 'description', 'place', 'age', 'price_per_year', 'is_automatic', 'is_manual', 'is_petrol', 'is_diesel', 'is_toshkent']
+2026-06-22 14:55:06,612 - INFO - Skewness summary (top 5):
+is_diesel    7.189807
+trim         2.207470
+is_manual    2.107902
+is_petrol    1.046991
+year         1.002513
+2026-06-22 14:55:06,643 - INFO - Starting RandomForest feature importance selection
+2026-06-22 14:55:06,645 - INFO - RandomForest selector input shapes: X_train=(1200, 13), X_test=(300, 13)
+2026-06-22 14:55:06,755 - INFO - RandomForest classifier trained
+2026-06-22 14:55:06,759 - INFO - Computed feature importances for 13 features
+2026-06-22 14:55:06,759 - INFO - Top 10 feature importances:
+price             0.188552
+price_per_year    0.181491
+model             0.142046
+is_petrol         0.122158
+description       0.103564
+age               0.087709
+year              0.086438
+place             0.031386
+trim              0.019298
+is_automatic      0.012150
+2026-06-22 14:55:06,759 - INFO - Top features for tree models: ['price', 'price_per_year', 'model', 'is_petrol', 'description', 'age', 'year', 'place', 'trim', 'is_automatic']
+2026-06-22 14:55:06,760 - INFO - Reduced train/test to selected RandomForest features: 10 features
+2026-06-22 14:55:06,767 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 14:55:06,770 - INFO - Starting training for all models
+2026-06-22 14:55:06,780 - INFO - Trained model: LogisticRegression
+2026-06-22 14:55:06,785 - INFO - Trained model: DecisionTree
+2026-06-22 14:55:06,803 - INFO - Trained model: OnevsOne
+2026-06-22 14:55:06,816 - INFO - Trained model: OnevsRest
+2026-06-22 14:55:06,816 - INFO - Completed training for all models
+2026-06-22 14:55:06,828 - INFO - Selecting best model based on accuracy
+2026-06-22 14:55:06,828 - INFO - Computing results for all algorithms
+2026-06-22 14:55:06,836 - INFO - Model LogisticRegression accuracy=0.7467, precision=0.7757, recall=0.7467, f1=0.7495
+2026-06-22 14:55:06,842 - INFO - Model DecisionTree accuracy=0.8667, precision=0.8780, recall=0.8667, f1=0.8688
+2026-06-22 14:55:06,850 - INFO - Model OnevsOne accuracy=0.7600, precision=0.7822, recall=0.7600, f1=0.7620
+2026-06-22 14:55:06,856 - INFO - Model OnevsRest accuracy=0.7467, precision=0.7623, recall=0.7467, f1=0.7455
+2026-06-22 14:55:06,858 - INFO - Best model selected: DecisionTree with accuracy 0.8667
+2026-06-22 14:55:06,859 - INFO - Saved best model to ../models/engineered/DecisionTree.joblib
+2026-06-22 14:55:06,863 - INFO - Computing results for all algorithms
+2026-06-22 14:55:19,353 - INFO - Computing results for all algorithms
+2026-06-22 14:55:19,367 - INFO - Model LogisticRegression accuracy=0.7467, precision=0.7757, recall=0.7467, f1=0.7495
+2026-06-22 14:55:19,374 - INFO - Model DecisionTree accuracy=0.8667, precision=0.8780, recall=0.8667, f1=0.8688
+2026-06-22 14:55:19,385 - INFO - Model OnevsOne accuracy=0.7600, precision=0.7822, recall=0.7600, f1=0.7620
+2026-06-22 14:55:19,393 - INFO - Model OnevsRest accuracy=0.7467, precision=0.7623, recall=0.7467, f1=0.7455

@@ -1,0 +1,360 @@
+2026-06-20 16:39:58,332 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-20 16:39:58,335 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-20 16:39:58,335 - INFO - Preprocessor initialized
+2026-06-20 16:39:58,335 - INFO - Starting fillna for training data
+2026-06-20 16:39:58,340 - INFO - Completed fillna for training data
+2026-06-20 16:39:58,340 - INFO - Starting fillna for test data
+2026-06-20 16:39:58,340 - INFO - Completed fillna for test data
+2026-06-20 16:39:58,340 - INFO - Starting encoding for training data with threshold=0
+2026-06-20 16:39:58,341 - INFO - Label encoded 'model'
+2026-06-20 16:39:58,341 - INFO - Label encoded 'trim'
+2026-06-20 16:39:58,343 - INFO - Label encoded 'description'
+2026-06-20 16:39:58,343 - INFO - Label encoded 'place'
+2026-06-20 16:39:58,343 - INFO - Completed encoding for training data
+2026-06-20 16:39:58,344 - INFO - Starting encoding for test data
+2026-06-20 16:39:58,418 - INFO - Completed encoding for test data
+2026-06-20 16:39:58,418 - INFO - Starting scaling for training data
+2026-06-20 16:39:58,419 - INFO - Scaled training column 'model'
+2026-06-20 16:39:58,420 - INFO - Scaled training column 'trim'
+2026-06-20 16:39:58,421 - INFO - Scaled training column 'price'
+2026-06-20 16:39:58,422 - INFO - Scaled training column 'year'
+2026-06-20 16:39:58,422 - INFO - Scaled training column 'description'
+2026-06-20 16:39:58,423 - INFO - Scaled training column 'place'
+2026-06-20 16:39:58,423 - INFO - Completed scaling for training data
+2026-06-20 16:39:58,423 - INFO - Starting scaling for test data
+2026-06-20 16:39:58,424 - INFO - Scaled test column 'model'
+2026-06-20 16:39:58,425 - INFO - Scaled test column 'trim'
+2026-06-20 16:39:58,425 - INFO - Scaled test column 'price'
+2026-06-20 16:39:58,426 - INFO - Scaled test column 'year'
+2026-06-20 16:39:58,426 - INFO - Scaled test column 'description'
+2026-06-20 16:39:58,426 - INFO - Scaled test column 'place'
+2026-06-20 16:39:58,426 - INFO - Completed scaling for test data
+2026-06-22 14:06:47,593 - INFO - Preprocessor initialized
+2026-06-22 14:06:50,506 - INFO - Starting fillna for training data
+2026-06-22 14:06:50,519 - INFO - Completed fillna for training data
+2026-06-22 14:06:50,519 - INFO - Starting fillna for test data
+2026-06-22 14:06:50,521 - INFO - Completed fillna for test data
+2026-06-22 14:09:07,891 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:09:07,897 - INFO - Label encoded 'model'
+2026-06-22 14:09:07,898 - INFO - Label encoded 'trim'
+2026-06-22 14:09:07,902 - INFO - Label encoded 'description'
+2026-06-22 14:09:07,902 - INFO - Label encoded 'place'
+2026-06-22 14:09:07,902 - INFO - Completed encoding for training data
+2026-06-22 14:09:07,902 - INFO - Starting encoding for test data
+2026-06-22 14:09:07,984 - INFO - Completed encoding for test data
+2026-06-22 14:13:06,063 - INFO - Preprocessor initialized
+2026-06-22 14:13:06,066 - INFO - Starting fillna for training data
+2026-06-22 14:13:06,076 - INFO - Completed fillna for training data
+2026-06-22 14:13:06,076 - INFO - Starting fillna for test data
+2026-06-22 14:13:06,076 - INFO - Completed fillna for test data
+2026-06-22 14:13:35,759 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:13:35,764 - INFO - Label encoded 'model'
+2026-06-22 14:13:35,765 - INFO - Label encoded 'trim'
+2026-06-22 14:13:35,769 - INFO - Label encoded 'description'
+2026-06-22 14:13:35,770 - INFO - Label encoded 'place'
+2026-06-22 14:13:35,770 - INFO - Completed encoding for training data
+2026-06-22 14:13:35,770 - INFO - Starting encoding for test data
+2026-06-22 14:13:35,856 - INFO - Completed encoding for test data
+2026-06-22 14:23:55,535 - INFO - Data loaded: 1500 rows, 7 cols
+2026-06-22 14:23:55,537 - INFO - Train and test split => Train: 1200, Test: 300
+2026-06-22 14:23:55,537 - INFO - Preprocessor initialized
+2026-06-22 14:23:55,537 - INFO - Starting fillna for training data
+2026-06-22 14:23:55,542 - INFO - Completed fillna for training data
+2026-06-22 14:23:55,542 - INFO - Starting fillna for test data
+2026-06-22 14:23:55,542 - INFO - Completed fillna for test data
+2026-06-22 14:23:55,542 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:23:55,543 - INFO - Label encoded 'model'
+2026-06-22 14:23:55,543 - INFO - Label encoded 'trim'
+2026-06-22 14:23:55,545 - INFO - Label encoded 'description'
+2026-06-22 14:23:55,545 - INFO - Label encoded 'place'
+2026-06-22 14:23:55,545 - INFO - Completed encoding for training data
+2026-06-22 14:23:55,545 - INFO - Starting encoding for test data
+2026-06-22 14:23:55,619 - INFO - Completed encoding for test data
+2026-06-22 14:31:46,931 - INFO - Starting scaling for training data
+2026-06-22 14:31:46,942 - INFO - Scaled training column 'model'
+2026-06-22 14:31:46,944 - INFO - Scaled training column 'trim'
+2026-06-22 14:31:46,945 - INFO - Scaled training column 'price'
+2026-06-22 14:31:46,946 - INFO - Scaled training column 'year'
+2026-06-22 14:31:46,948 - INFO - Scaled training column 'description'
+2026-06-22 14:31:46,949 - INFO - Scaled training column 'place'
+2026-06-22 14:31:46,950 - INFO - Scaled training column 'age'
+2026-06-22 14:31:46,951 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:31:46,952 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:31:46,953 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:31:46,955 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:31:46,956 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:31:46,958 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:31:46,958 - INFO - Completed scaling for training data
+2026-06-22 14:31:46,958 - INFO - Starting scaling for test data
+2026-06-22 14:31:46,959 - INFO - Scaled test column 'model'
+2026-06-22 14:31:46,959 - INFO - Scaled test column 'trim'
+2026-06-22 14:31:46,960 - INFO - Scaled test column 'price'
+2026-06-22 14:31:46,961 - INFO - Scaled test column 'year'
+2026-06-22 14:31:46,961 - INFO - Scaled test column 'description'
+2026-06-22 14:31:46,962 - INFO - Scaled test column 'place'
+2026-06-22 14:31:46,963 - INFO - Scaled test column 'age'
+2026-06-22 14:31:46,963 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:31:46,964 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:31:46,964 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:31:46,965 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:31:46,965 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:31:46,966 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:31:46,966 - INFO - Completed scaling for test data
+2026-06-22 14:34:28,017 - INFO - Preprocessor initialized
+2026-06-22 14:34:28,020 - INFO - Starting fillna for training data
+2026-06-22 14:34:28,027 - INFO - Completed fillna for training data
+2026-06-22 14:34:28,027 - INFO - Starting fillna for test data
+2026-06-22 14:34:28,028 - INFO - Completed fillna for test data
+2026-06-22 14:34:28,053 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:34:28,055 - INFO - Label encoded 'model'
+2026-06-22 14:34:28,055 - INFO - Label encoded 'trim'
+2026-06-22 14:34:28,057 - INFO - Label encoded 'description'
+2026-06-22 14:34:28,058 - INFO - Label encoded 'place'
+2026-06-22 14:34:28,058 - INFO - Completed encoding for training data
+2026-06-22 14:34:28,058 - INFO - Starting encoding for test data
+2026-06-22 14:34:28,131 - INFO - Completed encoding for test data
+2026-06-22 14:34:28,208 - INFO - Starting scaling for training data
+2026-06-22 14:34:28,210 - INFO - Scaled training column 'model'
+2026-06-22 14:34:28,211 - INFO - Scaled training column 'trim'
+2026-06-22 14:34:28,221 - INFO - Scaled training column 'price'
+2026-06-22 14:34:28,223 - INFO - Scaled training column 'year'
+2026-06-22 14:34:28,224 - INFO - Scaled training column 'description'
+2026-06-22 14:34:28,225 - INFO - Scaled training column 'place'
+2026-06-22 14:34:28,229 - INFO - Scaled training column 'age'
+2026-06-22 14:34:28,230 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:34:28,231 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:34:28,232 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:34:28,233 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:34:28,234 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:34:28,240 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:34:28,240 - INFO - Completed scaling for training data
+2026-06-22 14:34:28,241 - INFO - Starting scaling for test data
+2026-06-22 14:34:28,242 - INFO - Scaled test column 'model'
+2026-06-22 14:34:28,243 - INFO - Scaled test column 'trim'
+2026-06-22 14:34:28,243 - INFO - Scaled test column 'price'
+2026-06-22 14:34:28,245 - INFO - Scaled test column 'year'
+2026-06-22 14:34:28,246 - INFO - Scaled test column 'description'
+2026-06-22 14:34:28,247 - INFO - Scaled test column 'place'
+2026-06-22 14:34:28,248 - INFO - Scaled test column 'age'
+2026-06-22 14:34:28,248 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:34:28,249 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:34:28,249 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:34:28,250 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:34:28,250 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:34:28,250 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:34:28,250 - INFO - Completed scaling for test data
+2026-06-22 14:35:19,048 - INFO - Preprocessor initialized
+2026-06-22 14:35:19,051 - INFO - Starting fillna for training data
+2026-06-22 14:35:19,058 - INFO - Completed fillna for training data
+2026-06-22 14:35:19,058 - INFO - Starting fillna for test data
+2026-06-22 14:35:19,058 - INFO - Completed fillna for test data
+2026-06-22 14:35:19,079 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:35:19,080 - INFO - Label encoded 'model'
+2026-06-22 14:35:19,081 - INFO - Label encoded 'trim'
+2026-06-22 14:35:19,083 - INFO - Label encoded 'description'
+2026-06-22 14:35:19,084 - INFO - Label encoded 'place'
+2026-06-22 14:35:19,084 - INFO - Completed encoding for training data
+2026-06-22 14:35:19,084 - INFO - Starting encoding for test data
+2026-06-22 14:35:19,157 - INFO - Completed encoding for test data
+2026-06-22 14:35:19,212 - INFO - Starting scaling for training data
+2026-06-22 14:35:19,216 - INFO - Scaled training column 'model'
+2026-06-22 14:35:19,218 - INFO - Scaled training column 'trim'
+2026-06-22 14:35:19,219 - INFO - Scaled training column 'price'
+2026-06-22 14:35:19,220 - INFO - Scaled training column 'year'
+2026-06-22 14:35:19,221 - INFO - Scaled training column 'description'
+2026-06-22 14:35:19,222 - INFO - Scaled training column 'place'
+2026-06-22 14:35:19,224 - INFO - Scaled training column 'age'
+2026-06-22 14:35:19,225 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:35:19,227 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:35:19,230 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:35:19,231 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:35:19,233 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:35:19,234 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:35:19,234 - INFO - Completed scaling for training data
+2026-06-22 14:35:19,234 - INFO - Starting scaling for test data
+2026-06-22 14:35:19,234 - INFO - Scaled test column 'model'
+2026-06-22 14:35:19,235 - INFO - Scaled test column 'trim'
+2026-06-22 14:35:19,236 - INFO - Scaled test column 'price'
+2026-06-22 14:35:19,236 - INFO - Scaled test column 'year'
+2026-06-22 14:35:19,237 - INFO - Scaled test column 'description'
+2026-06-22 14:35:19,238 - INFO - Scaled test column 'place'
+2026-06-22 14:35:19,239 - INFO - Scaled test column 'age'
+2026-06-22 14:35:19,240 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:35:19,241 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:35:19,243 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:35:19,244 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:35:19,244 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:35:19,245 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:35:19,245 - INFO - Completed scaling for test data
+2026-06-22 14:36:58,465 - INFO - Preprocessor initialized
+2026-06-22 14:36:58,465 - INFO - Starting fillna for training data
+2026-06-22 14:36:58,468 - INFO - Completed fillna for training data
+2026-06-22 14:36:58,468 - INFO - Starting fillna for test data
+2026-06-22 14:36:58,468 - INFO - Completed fillna for test data
+2026-06-22 14:36:58,478 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:36:58,478 - INFO - Label encoded 'model'
+2026-06-22 14:36:58,479 - INFO - Label encoded 'trim'
+2026-06-22 14:36:58,481 - INFO - Label encoded 'description'
+2026-06-22 14:36:58,481 - INFO - Label encoded 'place'
+2026-06-22 14:36:58,481 - INFO - Completed encoding for training data
+2026-06-22 14:36:58,481 - INFO - Starting encoding for test data
+2026-06-22 14:36:58,556 - INFO - Completed encoding for test data
+2026-06-22 14:36:58,566 - INFO - Starting scaling for training data
+2026-06-22 14:36:58,567 - INFO - Scaled training column 'model'
+2026-06-22 14:36:58,568 - INFO - Scaled training column 'trim'
+2026-06-22 14:36:58,569 - INFO - Scaled training column 'price'
+2026-06-22 14:36:58,570 - INFO - Scaled training column 'year'
+2026-06-22 14:36:58,571 - INFO - Scaled training column 'description'
+2026-06-22 14:36:58,572 - INFO - Scaled training column 'place'
+2026-06-22 14:36:58,573 - INFO - Scaled training column 'age'
+2026-06-22 14:36:58,574 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:36:58,574 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:36:58,575 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:36:58,576 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:36:58,577 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:36:58,578 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:36:58,578 - INFO - Completed scaling for training data
+2026-06-22 14:36:58,578 - INFO - Starting scaling for test data
+2026-06-22 14:36:58,578 - INFO - Scaled test column 'model'
+2026-06-22 14:36:58,579 - INFO - Scaled test column 'trim'
+2026-06-22 14:36:58,579 - INFO - Scaled test column 'price'
+2026-06-22 14:36:58,580 - INFO - Scaled test column 'year'
+2026-06-22 14:36:58,580 - INFO - Scaled test column 'description'
+2026-06-22 14:36:58,581 - INFO - Scaled test column 'place'
+2026-06-22 14:36:58,581 - INFO - Scaled test column 'age'
+2026-06-22 14:36:58,582 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:36:58,582 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:36:58,583 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:36:58,583 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:36:58,583 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:36:58,584 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:36:58,584 - INFO - Completed scaling for test data
+2026-06-22 14:37:43,279 - INFO - Preprocessor initialized
+2026-06-22 14:37:43,279 - INFO - Starting fillna for training data
+2026-06-22 14:37:43,282 - INFO - Completed fillna for training data
+2026-06-22 14:37:43,282 - INFO - Starting fillna for test data
+2026-06-22 14:37:43,283 - INFO - Completed fillna for test data
+2026-06-22 14:37:43,291 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:37:43,292 - INFO - Label encoded 'model'
+2026-06-22 14:37:43,292 - INFO - Label encoded 'trim'
+2026-06-22 14:37:43,294 - INFO - Label encoded 'description'
+2026-06-22 14:37:43,294 - INFO - Label encoded 'place'
+2026-06-22 14:37:43,295 - INFO - Completed encoding for training data
+2026-06-22 14:37:43,295 - INFO - Starting encoding for test data
+2026-06-22 14:37:43,368 - INFO - Completed encoding for test data
+2026-06-22 14:37:43,369 - INFO - Starting scaling for training data
+2026-06-22 14:37:43,371 - INFO - Scaled training column 'model'
+2026-06-22 14:37:43,372 - INFO - Scaled training column 'trim'
+2026-06-22 14:37:43,373 - INFO - Scaled training column 'price'
+2026-06-22 14:37:43,373 - INFO - Scaled training column 'year'
+2026-06-22 14:37:43,374 - INFO - Scaled training column 'description'
+2026-06-22 14:37:43,375 - INFO - Scaled training column 'place'
+2026-06-22 14:37:43,376 - INFO - Scaled training column 'age'
+2026-06-22 14:37:43,377 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:37:43,378 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:37:43,379 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:37:43,380 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:37:43,381 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:37:43,382 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:37:43,382 - INFO - Completed scaling for training data
+2026-06-22 14:37:43,382 - INFO - Starting scaling for test data
+2026-06-22 14:37:43,382 - INFO - Scaled test column 'model'
+2026-06-22 14:37:43,383 - INFO - Scaled test column 'trim'
+2026-06-22 14:37:43,383 - INFO - Scaled test column 'price'
+2026-06-22 14:37:43,384 - INFO - Scaled test column 'year'
+2026-06-22 14:37:43,384 - INFO - Scaled test column 'description'
+2026-06-22 14:37:43,385 - INFO - Scaled test column 'place'
+2026-06-22 14:37:43,385 - INFO - Scaled test column 'age'
+2026-06-22 14:37:43,386 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:37:43,386 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:37:43,387 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:37:43,387 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:37:43,388 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:37:43,388 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:37:43,388 - INFO - Completed scaling for test data
+2026-06-22 14:38:05,966 - INFO - Preprocessor initialized
+2026-06-22 14:38:05,967 - INFO - Starting fillna for training data
+2026-06-22 14:38:05,970 - INFO - Completed fillna for training data
+2026-06-22 14:38:05,970 - INFO - Starting fillna for test data
+2026-06-22 14:38:05,971 - INFO - Completed fillna for test data
+2026-06-22 14:38:05,982 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:38:05,983 - INFO - Label encoded 'model'
+2026-06-22 14:38:05,983 - INFO - Label encoded 'trim'
+2026-06-22 14:38:05,985 - INFO - Label encoded 'description'
+2026-06-22 14:38:05,985 - INFO - Label encoded 'place'
+2026-06-22 14:38:05,985 - INFO - Completed encoding for training data
+2026-06-22 14:38:05,985 - INFO - Starting encoding for test data
+2026-06-22 14:38:06,061 - INFO - Completed encoding for test data
+2026-06-22 14:38:06,062 - INFO - Starting scaling for training data
+2026-06-22 14:38:06,063 - INFO - Scaled training column 'model'
+2026-06-22 14:38:06,064 - INFO - Scaled training column 'trim'
+2026-06-22 14:38:06,065 - INFO - Scaled training column 'price'
+2026-06-22 14:38:06,066 - INFO - Scaled training column 'year'
+2026-06-22 14:38:06,067 - INFO - Scaled training column 'description'
+2026-06-22 14:38:06,068 - INFO - Scaled training column 'place'
+2026-06-22 14:38:06,069 - INFO - Scaled training column 'age'
+2026-06-22 14:38:06,070 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:38:06,071 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:38:06,072 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:38:06,073 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:38:06,074 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:38:06,074 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:38:06,074 - INFO - Completed scaling for training data
+2026-06-22 14:38:06,076 - INFO - Starting scaling for test data
+2026-06-22 14:38:06,077 - INFO - Scaled test column 'model'
+2026-06-22 14:38:06,077 - INFO - Scaled test column 'trim'
+2026-06-22 14:38:06,078 - INFO - Scaled test column 'price'
+2026-06-22 14:38:06,078 - INFO - Scaled test column 'year'
+2026-06-22 14:38:06,078 - INFO - Scaled test column 'description'
+2026-06-22 14:38:06,079 - INFO - Scaled test column 'place'
+2026-06-22 14:38:06,079 - INFO - Scaled test column 'age'
+2026-06-22 14:38:06,080 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:38:06,080 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:38:06,081 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:38:06,081 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:38:06,082 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:38:06,082 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:38:06,082 - INFO - Completed scaling for test data
+2026-06-22 14:55:06,468 - INFO - Preprocessor initialized
+2026-06-22 14:55:06,471 - INFO - Starting fillna for training data
+2026-06-22 14:55:06,478 - INFO - Completed fillna for training data
+2026-06-22 14:55:06,478 - INFO - Starting fillna for test data
+2026-06-22 14:55:06,478 - INFO - Completed fillna for test data
+2026-06-22 14:55:06,500 - INFO - Starting encoding for training data with threshold=0
+2026-06-22 14:55:06,501 - INFO - Label encoded 'model'
+2026-06-22 14:55:06,502 - INFO - Label encoded 'trim'
+2026-06-22 14:55:06,504 - INFO - Label encoded 'description'
+2026-06-22 14:55:06,505 - INFO - Label encoded 'place'
+2026-06-22 14:55:06,505 - INFO - Completed encoding for training data
+2026-06-22 14:55:06,505 - INFO - Starting encoding for test data
+2026-06-22 14:55:06,582 - INFO - Completed encoding for test data
+2026-06-22 14:55:06,616 - INFO - Starting scaling for training data
+2026-06-22 14:55:06,618 - INFO - Scaled training column 'model'
+2026-06-22 14:55:06,619 - INFO - Scaled training column 'trim'
+2026-06-22 14:55:06,621 - INFO - Scaled training column 'price'
+2026-06-22 14:55:06,622 - INFO - Scaled training column 'year'
+2026-06-22 14:55:06,623 - INFO - Scaled training column 'description'
+2026-06-22 14:55:06,624 - INFO - Scaled training column 'place'
+2026-06-22 14:55:06,624 - INFO - Scaled training column 'age'
+2026-06-22 14:55:06,625 - INFO - Scaled training column 'price_per_year'
+2026-06-22 14:55:06,626 - INFO - Scaled training column 'is_automatic'
+2026-06-22 14:55:06,627 - INFO - Scaled training column 'is_manual'
+2026-06-22 14:55:06,628 - INFO - Scaled training column 'is_petrol'
+2026-06-22 14:55:06,629 - INFO - Scaled training column 'is_diesel'
+2026-06-22 14:55:06,629 - INFO - Scaled training column 'is_toshkent'
+2026-06-22 14:55:06,629 - INFO - Completed scaling for training data
+2026-06-22 14:55:06,630 - INFO - Starting scaling for test data
+2026-06-22 14:55:06,630 - INFO - Scaled test column 'model'
+2026-06-22 14:55:06,631 - INFO - Scaled test column 'trim'
+2026-06-22 14:55:06,631 - INFO - Scaled test column 'price'
+2026-06-22 14:55:06,632 - INFO - Scaled test column 'year'
+2026-06-22 14:55:06,632 - INFO - Scaled test column 'description'
+2026-06-22 14:55:06,632 - INFO - Scaled test column 'place'
+2026-06-22 14:55:06,633 - INFO - Scaled test column 'age'
+2026-06-22 14:55:06,633 - INFO - Scaled test column 'price_per_year'
+2026-06-22 14:55:06,634 - INFO - Scaled test column 'is_automatic'
+2026-06-22 14:55:06,634 - INFO - Scaled test column 'is_manual'
+2026-06-22 14:55:06,635 - INFO - Scaled test column 'is_petrol'
+2026-06-22 14:55:06,635 - INFO - Scaled test column 'is_diesel'
+2026-06-22 14:55:06,636 - INFO - Scaled test column 'is_toshkent'
+2026-06-22 14:55:06,636 - INFO - Completed scaling for test data

@@ -1,0 +1,13 @@
+# Virtual Environment
+myenv/
+
+# Large Data Files
+data/brands/*.csv
+data/merged/*.csv
+data/preprocessed/*.csv
+
+# Model Files
+models/
+*.joblib
+*.pkl
+*.pickle

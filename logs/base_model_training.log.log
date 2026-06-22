@@ -1,0 +1,187 @@
+2026-06-22 13:38:56,934 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 13:38:56,934 - INFO - Starting training for all models
+2026-06-22 13:38:56,956 - INFO - Trained model: LogisticRegression
+2026-06-22 13:38:56,962 - INFO - Trained model: DecisionTree
+2026-06-22 13:38:56,962 - INFO - Completed training for all models
+2026-06-22 13:38:56,962 - INFO - Selecting best model based on accuracy
+2026-06-22 13:38:56,964 - INFO - Model LogisticRegression accuracy: 0.5933
+2026-06-22 13:38:56,966 - INFO - Model DecisionTree accuracy: 0.7367
+2026-06-22 13:38:56,966 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 13:38:56,967 - INFO - Saved best model to models/baseline/DecisionTree.joblib
+2026-06-22 13:43:26,481 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 13:43:26,481 - INFO - Starting training for all models
+2026-06-22 13:43:26,497 - INFO - Trained model: LogisticRegression
+2026-06-22 13:43:26,502 - INFO - Trained model: DecisionTree
+2026-06-22 13:43:26,502 - INFO - Completed training for all models
+2026-06-22 13:43:26,502 - INFO - Selecting best model based on accuracy
+2026-06-22 13:43:26,504 - INFO - Model LogisticRegression accuracy: 0.5933
+2026-06-22 13:43:26,505 - INFO - Model DecisionTree accuracy: 0.7367
+2026-06-22 13:43:26,505 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 13:43:26,506 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 13:44:50,727 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 13:44:50,729 - INFO - Starting training for all models
+2026-06-22 13:44:50,746 - INFO - Trained model: LogisticRegression
+2026-06-22 13:44:50,750 - INFO - Trained model: DecisionTree
+2026-06-22 13:44:50,750 - INFO - Completed training for all models
+2026-06-22 13:44:50,750 - INFO - Selecting best model based on accuracy
+2026-06-22 13:44:50,752 - INFO - Model LogisticRegression accuracy: 0.5933
+2026-06-22 13:44:50,753 - INFO - Model DecisionTree accuracy: 0.7367
+2026-06-22 13:44:50,753 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 13:44:50,755 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 13:54:20,032 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 13:54:20,032 - INFO - Starting training for all models
+2026-06-22 13:54:20,067 - INFO - Trained model: LogisticRegression
+2026-06-22 13:54:20,079 - INFO - Trained model: DecisionTree
+2026-06-22 13:54:20,079 - INFO - Completed training for all models
+2026-06-22 13:54:20,079 - INFO - Selecting best model based on accuracy
+2026-06-22 13:54:20,081 - INFO - Model LogisticRegression accuracy: 0.5933
+2026-06-22 13:54:20,082 - INFO - Model DecisionTree accuracy: 0.7367
+2026-06-22 13:54:20,082 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 13:54:20,085 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 13:54:26,043 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 13:54:26,044 - INFO - Starting training for all models
+2026-06-22 13:54:26,057 - INFO - Trained model: LogisticRegression
+2026-06-22 13:54:26,061 - INFO - Trained model: DecisionTree
+2026-06-22 13:54:26,074 - INFO - Trained model: OnevsOne
+2026-06-22 13:54:26,086 - INFO - Trained model: OnevsRest
+2026-06-22 13:54:26,086 - INFO - Completed training for all models
+2026-06-22 13:54:26,086 - INFO - Selecting best model based on accuracy
+2026-06-22 13:54:26,088 - INFO - Model LogisticRegression accuracy: 0.5933
+2026-06-22 13:54:26,089 - INFO - Model DecisionTree accuracy: 0.7367
+2026-06-22 13:54:26,093 - INFO - Model OnevsOne accuracy: 0.5867
+2026-06-22 13:54:26,096 - INFO - Model OnevsRest accuracy: 0.5633
+2026-06-22 13:54:26,096 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 13:54:26,100 - INFO - Classification report for best model:
+              precision    recall  f1-score   support
+
+         BYD       0.67      0.88      0.76        66
+   Chevrolet       0.73      0.68      0.70        56
+      Daewoo       0.79      0.86      0.82        65
+     Hyundai       0.98      0.72      0.83        64
+         Kia       0.53      0.47      0.50        49
+
+    accuracy                           0.74       300
+   macro avg       0.74      0.72      0.72       300
+weighted avg       0.75      0.74      0.74       300
+
+2026-06-22 13:54:26,102 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 13:55:16,689 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 13:55:16,689 - INFO - Starting training for all models
+2026-06-22 13:55:16,701 - INFO - Trained model: LogisticRegression
+2026-06-22 13:55:16,705 - INFO - Trained model: DecisionTree
+2026-06-22 13:55:16,718 - INFO - Trained model: OnevsOne
+2026-06-22 13:55:16,728 - INFO - Trained model: OnevsRest
+2026-06-22 13:55:16,729 - INFO - Completed training for all models
+2026-06-22 13:55:16,729 - INFO - Selecting best model based on accuracy
+2026-06-22 13:55:16,730 - INFO - Model LogisticRegression accuracy: 0.5933
+2026-06-22 13:55:16,734 - INFO - Classification report for LogisticRegression:
+              precision    recall  f1-score   support
+
+         BYD       0.75      0.27      0.40        66
+   Chevrolet       0.52      0.59      0.55        56
+      Daewoo       0.78      0.94      0.85        65
+     Hyundai       0.87      0.42      0.57        64
+         Kia       0.38      0.80      0.51        49
+
+    accuracy                           0.59       300
+   macro avg       0.66      0.60      0.58       300
+weighted avg       0.68      0.59      0.58       300
+
+2026-06-22 13:55:16,736 - INFO - Model DecisionTree accuracy: 0.7367
+2026-06-22 13:55:16,740 - INFO - Classification report for DecisionTree:
+              precision    recall  f1-score   support
+
+         BYD       0.67      0.88      0.76        66
+   Chevrolet       0.73      0.68      0.70        56
+      Daewoo       0.79      0.86      0.82        65
+     Hyundai       0.98      0.72      0.83        64
+         Kia       0.53      0.47      0.50        49
+
+    accuracy                           0.74       300
+   macro avg       0.74      0.72      0.72       300
+weighted avg       0.75      0.74      0.74       300
+
+2026-06-22 13:55:16,743 - INFO - Model OnevsOne accuracy: 0.5867
+2026-06-22 13:55:16,747 - INFO - Classification report for OnevsOne:
+              precision    recall  f1-score   support
+
+         BYD       0.92      0.17      0.28        66
+   Chevrolet       0.55      0.73      0.63        56
+      Daewoo       0.83      0.89      0.86        65
+     Hyundai       0.75      0.47      0.58        64
+         Kia       0.35      0.73      0.47        49
+
+    accuracy                           0.59       300
+   macro avg       0.68      0.60      0.56       300
+weighted avg       0.70      0.59      0.57       300
+
+2026-06-22 13:55:16,750 - INFO - Model OnevsRest accuracy: 0.5633
+2026-06-22 13:55:16,754 - INFO - Classification report for OnevsRest:
+              precision    recall  f1-score   support
+
+         BYD       0.88      0.23      0.36        66
+   Chevrolet       0.55      0.64      0.60        56
+      Daewoo       0.79      0.91      0.84        65
+     Hyundai       0.90      0.30      0.45        64
+         Kia       0.33      0.82      0.47        49
+
+    accuracy                           0.56       300
+   macro avg       0.69      0.58      0.54       300
+weighted avg       0.71      0.56      0.54       300
+
+2026-06-22 13:55:16,754 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 13:55:16,756 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 14:54:09,616 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 14:54:09,616 - INFO - Starting training for all models
+2026-06-22 14:54:09,629 - INFO - Trained model: LogisticRegression
+2026-06-22 14:54:09,632 - INFO - Trained model: DecisionTree
+2026-06-22 14:54:09,644 - INFO - Trained model: OnevsOne
+2026-06-22 14:54:09,655 - INFO - Trained model: OnevsRest
+2026-06-22 14:54:09,655 - INFO - Completed training for all models
+2026-06-22 14:54:09,655 - INFO - Selecting best model based on accuracy
+2026-06-22 14:54:09,655 - INFO - Computing results for all algorithms
+2026-06-22 14:54:09,662 - INFO - Model LogisticRegression accuracy=0.5933, precision=0.6793, recall=0.5933, f1=0.5809
+2026-06-22 14:54:09,670 - INFO - Model DecisionTree accuracy=0.7367, precision=0.7501, recall=0.7367, f1=0.7351
+2026-06-22 14:54:09,679 - INFO - Model OnevsOne accuracy=0.5867, precision=0.7012, recall=0.5867, f1=0.5659
+2026-06-22 14:54:09,688 - INFO - Model OnevsRest accuracy=0.5633, precision=0.7145, recall=0.5633, f1=0.5450
+2026-06-22 14:54:09,691 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 14:54:09,692 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 14:54:09,696 - INFO - Computing results for all algorithms
+2026-06-22 14:54:09,708 - INFO - Model LogisticRegression accuracy=0.5933, precision=0.6793, recall=0.5933, f1=0.5809
+2026-06-22 14:54:09,718 - INFO - Model DecisionTree accuracy=0.7367, precision=0.7501, recall=0.7367, f1=0.7351
+2026-06-22 14:54:09,727 - INFO - Model OnevsOne accuracy=0.5867, precision=0.7012, recall=0.5867, f1=0.5659
+2026-06-22 14:54:09,738 - INFO - Model OnevsRest accuracy=0.5633, precision=0.7145, recall=0.5633, f1=0.5450
+2026-06-22 14:58:25,177 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 14:58:25,178 - INFO - Starting training for all models
+2026-06-22 14:58:25,190 - INFO - Trained model: LogisticRegression
+2026-06-22 14:58:25,193 - INFO - Trained model: DecisionTree
+2026-06-22 14:58:25,206 - INFO - Trained model: OnevsOne
+2026-06-22 14:58:25,216 - INFO - Trained model: OnevsRest
+2026-06-22 14:58:25,216 - INFO - Completed training for all models
+2026-06-22 14:58:25,216 - INFO - Selecting best model based on accuracy
+2026-06-22 14:58:25,216 - INFO - Computing results for all algorithms
+2026-06-22 14:58:25,224 - INFO - Model LogisticRegression accuracy=0.5933, precision=0.6793, recall=0.5933, f1=0.5809
+2026-06-22 14:58:25,232 - INFO - Model DecisionTree accuracy=0.7367, precision=0.7501, recall=0.7367, f1=0.7351
+2026-06-22 14:58:25,241 - INFO - Model OnevsOne accuracy=0.5867, precision=0.7012, recall=0.5867, f1=0.5659
+2026-06-22 14:58:25,250 - INFO - Model OnevsRest accuracy=0.5633, precision=0.7145, recall=0.5633, f1=0.5450
+2026-06-22 14:58:25,254 - INFO - Saved algorithm result summary to models/base_algorithm_results.csv
+2026-06-22 14:58:25,254 - INFO - Best model selected: DecisionTree with accuracy 0.7367
+2026-06-22 14:58:25,255 - INFO - Saved best model to ../models/baseline/DecisionTree.joblib
+2026-06-22 14:58:45,572 - INFO - Computing results for all algorithms
+2026-06-22 14:58:45,591 - INFO - Model LogisticRegression accuracy=0.5933, precision=0.6793, recall=0.5933, f1=0.5809
+2026-06-22 14:58:45,601 - INFO - Model DecisionTree accuracy=0.7367, precision=0.7501, recall=0.7367, f1=0.7351
+2026-06-22 14:58:45,611 - INFO - Model OnevsOne accuracy=0.5867, precision=0.7012, recall=0.5867, f1=0.5659
+2026-06-22 14:58:45,620 - INFO - Model OnevsRest accuracy=0.5633, precision=0.7145, recall=0.5633, f1=0.5450
+2026-06-22 14:58:45,623 - INFO - Saved algorithm result summary to models/engineered_algorithm_results.csv
+2026-06-22 14:59:06,320 - INFO - Computing results for all algorithms
+2026-06-22 14:59:06,336 - INFO - Model LogisticRegression accuracy=0.5933, precision=0.6793, recall=0.5933, f1=0.5809
+2026-06-22 14:59:06,347 - INFO - Model DecisionTree accuracy=0.7367, precision=0.7501, recall=0.7367, f1=0.7351
+2026-06-22 14:59:06,359 - INFO - Model OnevsOne accuracy=0.5867, precision=0.7012, recall=0.5867, f1=0.5659
+2026-06-22 14:59:06,369 - INFO - Model OnevsRest accuracy=0.5633, precision=0.7145, recall=0.5633, f1=0.5450
+2026-06-22 14:59:06,371 - INFO - Saved algorithm result summary to models/engineered_algorithm_results.csv
+2026-06-22 14:59:37,602 - INFO - Computing results for all algorithms
+2026-06-22 14:59:37,625 - INFO - Model LogisticRegression accuracy=0.5933, precision=0.6793, recall=0.5933, f1=0.5809
+2026-06-22 14:59:37,635 - INFO - Model DecisionTree accuracy=0.7367, precision=0.7501, recall=0.7367, f1=0.7351
+2026-06-22 14:59:37,646 - INFO - Model OnevsOne accuracy=0.5867, precision=0.7012, recall=0.5867, f1=0.5659
+2026-06-22 14:59:37,656 - INFO - Model OnevsRest accuracy=0.5633, precision=0.7145, recall=0.5633, f1=0.5450
+2026-06-22 14:59:37,659 - INFO - Saved algorithm result summary to ../models/engineered_algorithm_results.csv

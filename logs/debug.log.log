@@ -1,0 +1,7 @@
+2026-06-22 14:38:06,085 - INFO - ModelTrainer initialized with models: RandomForest, LinearRegression
+2026-06-22 14:38:06,085 - INFO - Starting training for all models
+2026-06-22 14:38:06,113 - INFO - Trained model: LogisticRegression
+2026-06-22 14:38:06,119 - INFO - Trained model: DecisionTree
+2026-06-22 14:38:06,141 - INFO - Trained model: OnevsOne
+2026-06-22 14:38:06,158 - INFO - Trained model: OnevsRest
+2026-06-22 14:38:06,158 - INFO - Completed training for all models

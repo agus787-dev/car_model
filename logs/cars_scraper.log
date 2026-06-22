@@ -1,0 +1,748 @@
+2026-06-20 15:53:50,939 - INFO - Initializing Cars_Scraper
+2026-06-20 15:53:50,940 - INFO - Output directory ready: /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data
+2026-06-20 15:53:50,940 - INFO - Brand CSV directory ready: /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands
+2026-06-20 15:53:50,940 - INFO - Merged CSV directory ready: /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/merged
+2026-06-20 15:53:50,940 - INFO - Starting scrape for all brands
+2026-06-20 15:53:50,940 - INFO - Scraping brand: chevrolet
+2026-06-20 15:53:50,940 - INFO - Fetching cars list for brand=chevrolet, page=1: https://avtoelon.uz/uz/avto/chevrolet/?page=1
+2026-06-20 15:53:53,898 - INFO - Found 24 listings for chevrolet page 1
+2026-06-20 15:53:53,900 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:53,902 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:53,904 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:53,906 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:53,906 - INFO - Parsed 20 car records for chevrolet page 1
+2026-06-20 15:53:53,907 - INFO - Scraped 20 car records for chevrolet page 1
+2026-06-20 15:53:54,912 - INFO - Fetching cars list for brand=chevrolet, page=2: https://avtoelon.uz/uz/avto/chevrolet/?page=2
+2026-06-20 15:53:57,246 - INFO - Found 24 listings for chevrolet page 2
+2026-06-20 15:53:57,249 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:57,251 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:57,253 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:57,255 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:53:57,255 - INFO - Parsed 20 car records for chevrolet page 2
+2026-06-20 15:53:57,255 - INFO - Scraped 20 car records for chevrolet page 2
+2026-06-20 15:53:58,260 - INFO - Fetching cars list for brand=chevrolet, page=3: https://avtoelon.uz/uz/avto/chevrolet/?page=3
+2026-06-20 15:54:00,689 - INFO - Found 24 listings for chevrolet page 3
+2026-06-20 15:54:00,691 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:00,693 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:00,695 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:00,698 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:00,698 - INFO - Parsed 20 car records for chevrolet page 3
+2026-06-20 15:54:00,698 - INFO - Scraped 20 car records for chevrolet page 3
+2026-06-20 15:54:01,703 - INFO - Fetching cars list for brand=chevrolet, page=4: https://avtoelon.uz/uz/avto/chevrolet/?page=4
+2026-06-20 15:54:04,558 - INFO - Found 24 listings for chevrolet page 4
+2026-06-20 15:54:04,561 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:04,563 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:04,565 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:04,567 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:04,567 - INFO - Parsed 20 car records for chevrolet page 4
+2026-06-20 15:54:04,567 - INFO - Scraped 20 car records for chevrolet page 4
+2026-06-20 15:54:05,572 - INFO - Fetching cars list for brand=chevrolet, page=5: https://avtoelon.uz/uz/avto/chevrolet/?page=5
+2026-06-20 15:54:08,253 - INFO - Found 24 listings for chevrolet page 5
+2026-06-20 15:54:08,255 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:08,257 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:08,259 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:08,261 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:08,261 - INFO - Parsed 20 car records for chevrolet page 5
+2026-06-20 15:54:08,261 - INFO - Scraped 20 car records for chevrolet page 5
+2026-06-20 15:54:09,266 - INFO - Fetching cars list for brand=chevrolet, page=6: https://avtoelon.uz/uz/avto/chevrolet/?page=6
+2026-06-20 15:54:12,456 - INFO - Found 24 listings for chevrolet page 6
+2026-06-20 15:54:12,458 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:12,460 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:12,462 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:12,464 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:12,464 - INFO - Parsed 20 car records for chevrolet page 6
+2026-06-20 15:54:12,465 - INFO - Scraped 20 car records for chevrolet page 6
+2026-06-20 15:54:13,470 - INFO - Fetching cars list for brand=chevrolet, page=7: https://avtoelon.uz/uz/avto/chevrolet/?page=7
+2026-06-20 15:54:15,977 - INFO - Found 24 listings for chevrolet page 7
+2026-06-20 15:54:15,979 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:15,981 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:15,983 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:15,985 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:15,985 - INFO - Parsed 20 car records for chevrolet page 7
+2026-06-20 15:54:15,985 - INFO - Scraped 20 car records for chevrolet page 7
+2026-06-20 15:54:16,991 - INFO - Fetching cars list for brand=chevrolet, page=8: https://avtoelon.uz/uz/avto/chevrolet/?page=8
+2026-06-20 15:54:19,304 - INFO - Found 24 listings for chevrolet page 8
+2026-06-20 15:54:19,306 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:19,308 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:19,310 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:19,312 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:19,312 - INFO - Parsed 20 car records for chevrolet page 8
+2026-06-20 15:54:19,313 - INFO - Scraped 20 car records for chevrolet page 8
+2026-06-20 15:54:20,318 - INFO - Fetching cars list for brand=chevrolet, page=9: https://avtoelon.uz/uz/avto/chevrolet/?page=9
+2026-06-20 15:54:22,721 - INFO - Found 24 listings for chevrolet page 9
+2026-06-20 15:54:22,723 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:22,726 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:22,728 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:22,730 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:22,730 - INFO - Parsed 20 car records for chevrolet page 9
+2026-06-20 15:54:22,731 - INFO - Scraped 20 car records for chevrolet page 9
+2026-06-20 15:54:23,736 - INFO - Fetching cars list for brand=chevrolet, page=10: https://avtoelon.uz/uz/avto/chevrolet/?page=10
+2026-06-20 15:54:26,356 - INFO - Found 24 listings for chevrolet page 10
+2026-06-20 15:54:26,358 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:26,360 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:26,362 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:26,364 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:26,364 - INFO - Parsed 20 car records for chevrolet page 10
+2026-06-20 15:54:26,365 - INFO - Scraped 20 car records for chevrolet page 10
+2026-06-20 15:54:27,370 - INFO - Fetching cars list for brand=chevrolet, page=11: https://avtoelon.uz/uz/avto/chevrolet/?page=11
+2026-06-20 15:54:30,164 - INFO - Found 24 listings for chevrolet page 11
+2026-06-20 15:54:30,166 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:30,168 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:30,170 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:30,173 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:30,173 - INFO - Parsed 20 car records for chevrolet page 11
+2026-06-20 15:54:30,173 - INFO - Scraped 20 car records for chevrolet page 11
+2026-06-20 15:54:31,178 - INFO - Fetching cars list for brand=chevrolet, page=12: https://avtoelon.uz/uz/avto/chevrolet/?page=12
+2026-06-20 15:54:33,358 - INFO - Found 24 listings for chevrolet page 12
+2026-06-20 15:54:33,360 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:33,362 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:33,364 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:33,366 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:33,366 - INFO - Parsed 20 car records for chevrolet page 12
+2026-06-20 15:54:33,366 - INFO - Scraped 20 car records for chevrolet page 12
+2026-06-20 15:54:34,372 - INFO - Fetching cars list for brand=chevrolet, page=13: https://avtoelon.uz/uz/avto/chevrolet/?page=13
+2026-06-20 15:54:36,624 - INFO - Found 24 listings for chevrolet page 13
+2026-06-20 15:54:36,626 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:36,628 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:36,630 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:36,633 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:36,633 - INFO - Parsed 20 car records for chevrolet page 13
+2026-06-20 15:54:36,633 - INFO - Scraped 20 car records for chevrolet page 13
+2026-06-20 15:54:37,638 - INFO - Fetching cars list for brand=chevrolet, page=14: https://avtoelon.uz/uz/avto/chevrolet/?page=14
+2026-06-20 15:54:40,438 - INFO - Found 24 listings for chevrolet page 14
+2026-06-20 15:54:40,440 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:40,442 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:40,444 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:40,446 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:40,446 - INFO - Parsed 20 car records for chevrolet page 14
+2026-06-20 15:54:40,447 - INFO - Scraped 20 car records for chevrolet page 14
+2026-06-20 15:54:41,452 - INFO - Fetching cars list for brand=chevrolet, page=15: https://avtoelon.uz/uz/avto/chevrolet/?page=15
+2026-06-20 15:54:43,916 - INFO - Found 24 listings for chevrolet page 15
+2026-06-20 15:54:43,918 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:43,920 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:43,923 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:43,925 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:43,925 - INFO - Parsed 20 car records for chevrolet page 15
+2026-06-20 15:54:43,925 - INFO - Scraped 20 car records for chevrolet page 15
+2026-06-20 15:54:44,946 - INFO - Saved 300 records to /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/chevrolet.csv
+2026-06-20 15:54:44,946 - INFO - Scraping brand: daewoo
+2026-06-20 15:54:44,946 - INFO - Fetching cars list for brand=daewoo, page=1: https://avtoelon.uz/uz/avto/daewoo/?page=1
+2026-06-20 15:54:48,081 - INFO - Found 24 listings for daewoo page 1
+2026-06-20 15:54:48,083 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:48,085 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:48,087 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:48,090 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:48,090 - INFO - Parsed 20 car records for daewoo page 1
+2026-06-20 15:54:48,090 - INFO - Scraped 20 car records for daewoo page 1
+2026-06-20 15:54:49,095 - INFO - Fetching cars list for brand=daewoo, page=2: https://avtoelon.uz/uz/avto/daewoo/?page=2
+2026-06-20 15:54:51,949 - INFO - Found 24 listings for daewoo page 2
+2026-06-20 15:54:51,951 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:51,953 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:51,955 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:51,957 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:51,957 - INFO - Parsed 20 car records for daewoo page 2
+2026-06-20 15:54:51,958 - INFO - Scraped 20 car records for daewoo page 2
+2026-06-20 15:54:52,963 - INFO - Fetching cars list for brand=daewoo, page=3: https://avtoelon.uz/uz/avto/daewoo/?page=3
+2026-06-20 15:54:55,274 - INFO - Found 24 listings for daewoo page 3
+2026-06-20 15:54:55,276 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:55,278 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:55,280 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:55,282 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:55,282 - INFO - Parsed 20 car records for daewoo page 3
+2026-06-20 15:54:55,282 - INFO - Scraped 20 car records for daewoo page 3
+2026-06-20 15:54:56,288 - INFO - Fetching cars list for brand=daewoo, page=4: https://avtoelon.uz/uz/avto/daewoo/?page=4
+2026-06-20 15:54:58,990 - INFO - Found 24 listings for daewoo page 4
+2026-06-20 15:54:58,992 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:58,994 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:58,996 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:58,998 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:54:58,998 - INFO - Parsed 20 car records for daewoo page 4
+2026-06-20 15:54:58,999 - INFO - Scraped 20 car records for daewoo page 4
+2026-06-20 15:55:00,004 - INFO - Fetching cars list for brand=daewoo, page=5: https://avtoelon.uz/uz/avto/daewoo/?page=5
+2026-06-20 15:55:02,650 - INFO - Found 24 listings for daewoo page 5
+2026-06-20 15:55:02,653 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:02,655 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:02,657 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:02,659 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:02,659 - INFO - Parsed 20 car records for daewoo page 5
+2026-06-20 15:55:02,659 - INFO - Scraped 20 car records for daewoo page 5
+2026-06-20 15:55:03,664 - INFO - Fetching cars list for brand=daewoo, page=6: https://avtoelon.uz/uz/avto/daewoo/?page=6
+2026-06-20 15:55:06,225 - INFO - Found 24 listings for daewoo page 6
+2026-06-20 15:55:06,227 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:06,230 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:06,231 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:06,233 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:06,233 - INFO - Parsed 20 car records for daewoo page 6
+2026-06-20 15:55:06,234 - INFO - Scraped 20 car records for daewoo page 6
+2026-06-20 15:55:07,239 - INFO - Fetching cars list for brand=daewoo, page=7: https://avtoelon.uz/uz/avto/daewoo/?page=7
+2026-06-20 15:55:09,725 - INFO - Found 24 listings for daewoo page 7
+2026-06-20 15:55:09,727 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:09,729 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:09,730 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:09,732 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:09,732 - INFO - Parsed 20 car records for daewoo page 7
+2026-06-20 15:55:09,733 - INFO - Scraped 20 car records for daewoo page 7
+2026-06-20 15:55:10,738 - INFO - Fetching cars list for brand=daewoo, page=8: https://avtoelon.uz/uz/avto/daewoo/?page=8
+2026-06-20 15:55:12,901 - INFO - Found 24 listings for daewoo page 8
+2026-06-20 15:55:12,903 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:12,905 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:12,907 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:12,908 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:12,909 - INFO - Parsed 20 car records for daewoo page 8
+2026-06-20 15:55:12,909 - INFO - Scraped 20 car records for daewoo page 8
+2026-06-20 15:55:13,914 - INFO - Fetching cars list for brand=daewoo, page=9: https://avtoelon.uz/uz/avto/daewoo/?page=9
+2026-06-20 15:55:16,362 - INFO - Found 24 listings for daewoo page 9
+2026-06-20 15:55:16,364 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:16,366 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:16,368 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:16,369 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:16,369 - INFO - Parsed 20 car records for daewoo page 9
+2026-06-20 15:55:16,370 - INFO - Scraped 20 car records for daewoo page 9
+2026-06-20 15:55:17,375 - INFO - Fetching cars list for brand=daewoo, page=10: https://avtoelon.uz/uz/avto/daewoo/?page=10
+2026-06-20 15:55:19,835 - INFO - Found 24 listings for daewoo page 10
+2026-06-20 15:55:19,837 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:19,839 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:19,841 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:19,843 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:19,843 - INFO - Parsed 20 car records for daewoo page 10
+2026-06-20 15:55:19,843 - INFO - Scraped 20 car records for daewoo page 10
+2026-06-20 15:55:20,848 - INFO - Fetching cars list for brand=daewoo, page=11: https://avtoelon.uz/uz/avto/daewoo/?page=11
+2026-06-20 15:55:24,180 - INFO - Found 24 listings for daewoo page 11
+2026-06-20 15:55:24,182 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:24,184 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:24,185 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:24,187 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:24,187 - INFO - Parsed 20 car records for daewoo page 11
+2026-06-20 15:55:24,188 - INFO - Scraped 20 car records for daewoo page 11
+2026-06-20 15:55:25,193 - INFO - Fetching cars list for brand=daewoo, page=12: https://avtoelon.uz/uz/avto/daewoo/?page=12
+2026-06-20 15:55:27,992 - INFO - Found 24 listings for daewoo page 12
+2026-06-20 15:55:27,994 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:27,996 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:27,997 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:27,999 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:27,999 - INFO - Parsed 20 car records for daewoo page 12
+2026-06-20 15:55:28,000 - INFO - Scraped 20 car records for daewoo page 12
+2026-06-20 15:55:29,005 - INFO - Fetching cars list for brand=daewoo, page=13: https://avtoelon.uz/uz/avto/daewoo/?page=13
+2026-06-20 15:55:31,425 - INFO - Found 24 listings for daewoo page 13
+2026-06-20 15:55:31,427 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:31,429 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:31,431 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:31,434 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:31,434 - INFO - Parsed 20 car records for daewoo page 13
+2026-06-20 15:55:31,434 - INFO - Scraped 20 car records for daewoo page 13
+2026-06-20 15:55:32,439 - INFO - Fetching cars list for brand=daewoo, page=14: https://avtoelon.uz/uz/avto/daewoo/?page=14
+2026-06-20 15:55:34,888 - INFO - Found 24 listings for daewoo page 14
+2026-06-20 15:55:34,890 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:34,891 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:34,893 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:34,895 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:34,896 - INFO - Parsed 20 car records for daewoo page 14
+2026-06-20 15:55:34,896 - INFO - Scraped 20 car records for daewoo page 14
+2026-06-20 15:55:35,901 - INFO - Fetching cars list for brand=daewoo, page=15: https://avtoelon.uz/uz/avto/daewoo/?page=15
+2026-06-20 15:55:38,245 - INFO - Found 24 listings for daewoo page 15
+2026-06-20 15:55:38,247 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:38,249 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:38,250 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:38,253 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:38,253 - INFO - Parsed 20 car records for daewoo page 15
+2026-06-20 15:55:38,253 - INFO - Scraped 20 car records for daewoo page 15
+2026-06-20 15:55:39,268 - INFO - Saved 300 records to /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/daewoo.csv
+2026-06-20 15:55:39,268 - INFO - Scraping brand: kia
+2026-06-20 15:55:39,268 - INFO - Fetching cars list for brand=kia, page=1: https://avtoelon.uz/uz/avto/kia/?page=1
+2026-06-20 15:55:42,324 - INFO - Found 24 listings for kia page 1
+2026-06-20 15:55:42,326 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:42,328 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:42,331 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:42,333 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:42,333 - INFO - Parsed 20 car records for kia page 1
+2026-06-20 15:55:42,333 - INFO - Scraped 20 car records for kia page 1
+2026-06-20 15:55:43,338 - INFO - Fetching cars list for brand=kia, page=2: https://avtoelon.uz/uz/avto/kia/?page=2
+2026-06-20 15:55:45,631 - INFO - Found 24 listings for kia page 2
+2026-06-20 15:55:45,633 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:45,635 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:45,638 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:45,640 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:45,640 - INFO - Parsed 20 car records for kia page 2
+2026-06-20 15:55:45,640 - INFO - Scraped 20 car records for kia page 2
+2026-06-20 15:55:46,645 - INFO - Fetching cars list for brand=kia, page=3: https://avtoelon.uz/uz/avto/kia/?page=3
+2026-06-20 15:55:48,806 - INFO - Found 24 listings for kia page 3
+2026-06-20 15:55:48,808 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:48,835 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:48,837 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:48,840 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:48,840 - INFO - Parsed 20 car records for kia page 3
+2026-06-20 15:55:48,840 - INFO - Scraped 20 car records for kia page 3
+2026-06-20 15:55:49,845 - INFO - Fetching cars list for brand=kia, page=4: https://avtoelon.uz/uz/avto/kia/?page=4
+2026-06-20 15:55:53,715 - INFO - Found 24 listings for kia page 4
+2026-06-20 15:55:53,718 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:53,720 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:53,722 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:53,724 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:53,724 - INFO - Parsed 20 car records for kia page 4
+2026-06-20 15:55:53,725 - INFO - Scraped 20 car records for kia page 4
+2026-06-20 15:55:54,730 - INFO - Fetching cars list for brand=kia, page=5: https://avtoelon.uz/uz/avto/kia/?page=5
+2026-06-20 15:55:57,262 - INFO - Found 24 listings for kia page 5
+2026-06-20 15:55:57,264 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:57,267 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:57,269 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:57,271 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:55:57,271 - INFO - Parsed 20 car records for kia page 5
+2026-06-20 15:55:57,271 - INFO - Scraped 20 car records for kia page 5
+2026-06-20 15:55:58,276 - INFO - Fetching cars list for brand=kia, page=6: https://avtoelon.uz/uz/avto/kia/?page=6
+2026-06-20 15:56:00,568 - INFO - Found 24 listings for kia page 6
+2026-06-20 15:56:00,570 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:00,572 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:00,574 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:00,576 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:00,576 - INFO - Parsed 20 car records for kia page 6
+2026-06-20 15:56:00,577 - INFO - Scraped 20 car records for kia page 6
+2026-06-20 15:56:01,582 - INFO - Fetching cars list for brand=kia, page=7: https://avtoelon.uz/uz/avto/kia/?page=7
+2026-06-20 15:56:03,970 - INFO - Found 24 listings for kia page 7
+2026-06-20 15:56:03,972 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:03,974 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:03,976 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:03,978 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:03,978 - INFO - Parsed 20 car records for kia page 7
+2026-06-20 15:56:03,978 - INFO - Scraped 20 car records for kia page 7
+2026-06-20 15:56:04,983 - INFO - Fetching cars list for brand=kia, page=8: https://avtoelon.uz/uz/avto/kia/?page=8
+2026-06-20 15:56:07,253 - INFO - Found 24 listings for kia page 8
+2026-06-20 15:56:07,255 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:07,257 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:07,259 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:07,261 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:07,261 - INFO - Parsed 20 car records for kia page 8
+2026-06-20 15:56:07,261 - INFO - Scraped 20 car records for kia page 8
+2026-06-20 15:56:08,266 - INFO - Fetching cars list for brand=kia, page=9: https://avtoelon.uz/uz/avto/kia/?page=9
+2026-06-20 15:56:10,743 - INFO - Found 24 listings for kia page 9
+2026-06-20 15:56:10,745 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:10,747 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:10,749 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:10,751 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:10,751 - INFO - Parsed 20 car records for kia page 9
+2026-06-20 15:56:10,751 - INFO - Scraped 20 car records for kia page 9
+2026-06-20 15:56:11,756 - INFO - Fetching cars list for brand=kia, page=10: https://avtoelon.uz/uz/avto/kia/?page=10
+2026-06-20 15:56:14,200 - INFO - Found 24 listings for kia page 10
+2026-06-20 15:56:14,202 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:14,204 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:14,206 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:14,208 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:14,208 - INFO - Parsed 20 car records for kia page 10
+2026-06-20 15:56:14,208 - INFO - Scraped 20 car records for kia page 10
+2026-06-20 15:56:15,213 - INFO - Fetching cars list for brand=kia, page=11: https://avtoelon.uz/uz/avto/kia/?page=11
+2026-06-20 15:56:17,441 - INFO - Found 24 listings for kia page 11
+2026-06-20 15:56:17,443 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:17,444 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:17,446 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:17,448 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:17,448 - INFO - Parsed 20 car records for kia page 11
+2026-06-20 15:56:17,449 - INFO - Scraped 20 car records for kia page 11
+2026-06-20 15:56:18,454 - INFO - Fetching cars list for brand=kia, page=12: https://avtoelon.uz/uz/avto/kia/?page=12
+2026-06-20 15:56:21,281 - INFO - Found 24 listings for kia page 12
+2026-06-20 15:56:21,282 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:21,284 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:21,286 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:21,288 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:21,288 - INFO - Parsed 20 car records for kia page 12
+2026-06-20 15:56:21,289 - INFO - Scraped 20 car records for kia page 12
+2026-06-20 15:56:22,294 - INFO - Fetching cars list for brand=kia, page=13: https://avtoelon.uz/uz/avto/kia/?page=13
+2026-06-20 15:56:24,629 - INFO - Found 24 listings for kia page 13
+2026-06-20 15:56:24,631 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:24,633 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:24,635 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:24,637 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:24,637 - INFO - Parsed 20 car records for kia page 13
+2026-06-20 15:56:24,637 - INFO - Scraped 20 car records for kia page 13
+2026-06-20 15:56:25,642 - INFO - Fetching cars list for brand=kia, page=14: https://avtoelon.uz/uz/avto/kia/?page=14
+2026-06-20 15:56:28,027 - INFO - Found 24 listings for kia page 14
+2026-06-20 15:56:28,029 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:28,031 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:28,033 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:28,035 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:28,035 - INFO - Parsed 20 car records for kia page 14
+2026-06-20 15:56:28,035 - INFO - Scraped 20 car records for kia page 14
+2026-06-20 15:56:29,040 - INFO - Fetching cars list for brand=kia, page=15: https://avtoelon.uz/uz/avto/kia/?page=15
+2026-06-20 15:56:31,271 - INFO - Found 24 listings for kia page 15
+2026-06-20 15:56:31,273 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:31,275 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:31,277 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:31,279 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:31,279 - INFO - Parsed 20 car records for kia page 15
+2026-06-20 15:56:31,279 - INFO - Scraped 20 car records for kia page 15
+2026-06-20 15:56:32,293 - INFO - Saved 300 records to /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/kia.csv
+2026-06-20 15:56:32,293 - INFO - Scraping brand: byd
+2026-06-20 15:56:32,293 - INFO - Fetching cars list for brand=byd, page=1: https://avtoelon.uz/uz/avto/byd/?page=1
+2026-06-20 15:56:35,536 - INFO - Found 24 listings for byd page 1
+2026-06-20 15:56:35,538 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:35,540 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:35,542 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:35,544 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:35,544 - INFO - Parsed 20 car records for byd page 1
+2026-06-20 15:56:35,544 - INFO - Scraped 20 car records for byd page 1
+2026-06-20 15:56:36,549 - INFO - Fetching cars list for brand=byd, page=2: https://avtoelon.uz/uz/avto/byd/?page=2
+2026-06-20 15:56:38,788 - INFO - Found 24 listings for byd page 2
+2026-06-20 15:56:38,790 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:38,792 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:38,793 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:38,796 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:38,796 - INFO - Parsed 20 car records for byd page 2
+2026-06-20 15:56:38,796 - INFO - Scraped 20 car records for byd page 2
+2026-06-20 15:56:39,801 - INFO - Fetching cars list for brand=byd, page=3: https://avtoelon.uz/uz/avto/byd/?page=3
+2026-06-20 15:56:42,172 - INFO - Found 24 listings for byd page 3
+2026-06-20 15:56:42,174 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:42,176 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:42,178 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:42,180 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:42,180 - INFO - Parsed 20 car records for byd page 3
+2026-06-20 15:56:42,181 - INFO - Scraped 20 car records for byd page 3
+2026-06-20 15:56:43,186 - INFO - Fetching cars list for brand=byd, page=4: https://avtoelon.uz/uz/avto/byd/?page=4
+2026-06-20 15:56:45,424 - INFO - Found 24 listings for byd page 4
+2026-06-20 15:56:45,426 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:45,428 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:45,430 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:45,432 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:45,432 - INFO - Parsed 20 car records for byd page 4
+2026-06-20 15:56:45,432 - INFO - Scraped 20 car records for byd page 4
+2026-06-20 15:56:46,438 - INFO - Fetching cars list for brand=byd, page=5: https://avtoelon.uz/uz/avto/byd/?page=5
+2026-06-20 15:56:48,812 - INFO - Found 24 listings for byd page 5
+2026-06-20 15:56:48,814 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:48,816 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:48,818 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:48,820 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:48,820 - INFO - Parsed 20 car records for byd page 5
+2026-06-20 15:56:48,820 - INFO - Scraped 20 car records for byd page 5
+2026-06-20 15:56:49,825 - INFO - Fetching cars list for brand=byd, page=6: https://avtoelon.uz/uz/avto/byd/?page=6
+2026-06-20 15:56:52,302 - INFO - Found 24 listings for byd page 6
+2026-06-20 15:56:52,305 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:52,307 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:52,309 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:52,311 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:52,311 - INFO - Parsed 20 car records for byd page 6
+2026-06-20 15:56:52,312 - INFO - Scraped 20 car records for byd page 6
+2026-06-20 15:56:53,317 - INFO - Fetching cars list for brand=byd, page=7: https://avtoelon.uz/uz/avto/byd/?page=7
+2026-06-20 15:56:55,724 - INFO - Found 24 listings for byd page 7
+2026-06-20 15:56:55,726 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:55,728 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:55,730 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:55,733 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:55,733 - INFO - Parsed 20 car records for byd page 7
+2026-06-20 15:56:55,733 - INFO - Scraped 20 car records for byd page 7
+2026-06-20 15:56:56,738 - INFO - Fetching cars list for brand=byd, page=8: https://avtoelon.uz/uz/avto/byd/?page=8
+2026-06-20 15:56:58,946 - INFO - Found 24 listings for byd page 8
+2026-06-20 15:56:58,948 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:58,950 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:58,952 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:58,954 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:56:58,954 - INFO - Parsed 20 car records for byd page 8
+2026-06-20 15:56:58,954 - INFO - Scraped 20 car records for byd page 8
+2026-06-20 15:56:59,960 - INFO - Fetching cars list for brand=byd, page=9: https://avtoelon.uz/uz/avto/byd/?page=9
+2026-06-20 15:57:02,442 - INFO - Found 24 listings for byd page 9
+2026-06-20 15:57:02,444 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:02,446 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:02,448 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:02,450 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:02,450 - INFO - Parsed 20 car records for byd page 9
+2026-06-20 15:57:02,451 - INFO - Scraped 20 car records for byd page 9
+2026-06-20 15:57:03,456 - INFO - Fetching cars list for brand=byd, page=10: https://avtoelon.uz/uz/avto/byd/?page=10
+2026-06-20 15:57:06,000 - INFO - Found 24 listings for byd page 10
+2026-06-20 15:57:06,003 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:06,005 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:06,007 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:06,009 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:06,009 - INFO - Parsed 20 car records for byd page 10
+2026-06-20 15:57:06,009 - INFO - Scraped 20 car records for byd page 10
+2026-06-20 15:57:07,014 - INFO - Fetching cars list for brand=byd, page=11: https://avtoelon.uz/uz/avto/byd/?page=11
+2026-06-20 15:57:09,515 - INFO - Found 24 listings for byd page 11
+2026-06-20 15:57:09,517 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:09,518 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:09,520 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:09,522 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:09,522 - INFO - Parsed 20 car records for byd page 11
+2026-06-20 15:57:09,523 - INFO - Scraped 20 car records for byd page 11
+2026-06-20 15:57:10,528 - INFO - Fetching cars list for brand=byd, page=12: https://avtoelon.uz/uz/avto/byd/?page=12
+2026-06-20 15:57:13,079 - INFO - Found 24 listings for byd page 12
+2026-06-20 15:57:13,081 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:13,083 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:13,085 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:13,087 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:13,087 - INFO - Parsed 20 car records for byd page 12
+2026-06-20 15:57:13,087 - INFO - Scraped 20 car records for byd page 12
+2026-06-20 15:57:14,092 - INFO - Fetching cars list for brand=byd, page=13: https://avtoelon.uz/uz/avto/byd/?page=13
+2026-06-20 15:57:16,504 - INFO - Found 24 listings for byd page 13
+2026-06-20 15:57:16,506 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:16,507 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:16,509 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:16,511 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:16,511 - INFO - Parsed 20 car records for byd page 13
+2026-06-20 15:57:16,511 - INFO - Scraped 20 car records for byd page 13
+2026-06-20 15:57:17,516 - INFO - Fetching cars list for brand=byd, page=14: https://avtoelon.uz/uz/avto/byd/?page=14
+2026-06-20 15:57:20,039 - INFO - Found 24 listings for byd page 14
+2026-06-20 15:57:20,041 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:20,043 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:20,045 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:20,047 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:20,047 - INFO - Parsed 20 car records for byd page 14
+2026-06-20 15:57:20,047 - INFO - Scraped 20 car records for byd page 14
+2026-06-20 15:57:21,052 - INFO - Fetching cars list for brand=byd, page=15: https://avtoelon.uz/uz/avto/byd/?page=15
+2026-06-20 15:57:23,520 - INFO - Found 24 listings for byd page 15
+2026-06-20 15:57:23,522 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:23,523 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:23,525 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:23,527 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:23,527 - INFO - Parsed 20 car records for byd page 15
+2026-06-20 15:57:23,528 - INFO - Scraped 20 car records for byd page 15
+2026-06-20 15:57:24,543 - INFO - Saved 300 records to /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/byd.csv
+2026-06-20 15:57:24,544 - INFO - Scraping brand: hyundai
+2026-06-20 15:57:24,544 - INFO - Fetching cars list for brand=hyundai, page=1: https://avtoelon.uz/uz/avto/hyundai/?page=1
+2026-06-20 15:57:28,625 - INFO - Found 24 listings for hyundai page 1
+2026-06-20 15:57:28,627 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:28,629 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:28,631 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:28,634 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:28,634 - INFO - Parsed 20 car records for hyundai page 1
+2026-06-20 15:57:28,634 - INFO - Scraped 20 car records for hyundai page 1
+2026-06-20 15:57:29,639 - INFO - Fetching cars list for brand=hyundai, page=2: https://avtoelon.uz/uz/avto/hyundai/?page=2
+2026-06-20 15:57:32,150 - INFO - Found 24 listings for hyundai page 2
+2026-06-20 15:57:32,153 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:32,155 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:32,158 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:32,160 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:32,160 - INFO - Parsed 20 car records for hyundai page 2
+2026-06-20 15:57:32,160 - INFO - Scraped 20 car records for hyundai page 2
+2026-06-20 15:57:33,165 - INFO - Fetching cars list for brand=hyundai, page=3: https://avtoelon.uz/uz/avto/hyundai/?page=3
+2026-06-20 15:57:35,501 - INFO - Found 24 listings for hyundai page 3
+2026-06-20 15:57:35,503 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:35,504 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:35,506 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:35,508 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:35,508 - INFO - Parsed 20 car records for hyundai page 3
+2026-06-20 15:57:35,509 - INFO - Scraped 20 car records for hyundai page 3
+2026-06-20 15:57:36,514 - INFO - Fetching cars list for brand=hyundai, page=4: https://avtoelon.uz/uz/avto/hyundai/?page=4
+2026-06-20 15:57:38,979 - INFO - Found 24 listings for hyundai page 4
+2026-06-20 15:57:38,981 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:38,982 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:38,984 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:38,986 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:38,986 - INFO - Parsed 20 car records for hyundai page 4
+2026-06-20 15:57:38,987 - INFO - Scraped 20 car records for hyundai page 4
+2026-06-20 15:57:39,992 - INFO - Fetching cars list for brand=hyundai, page=5: https://avtoelon.uz/uz/avto/hyundai/?page=5
+2026-06-20 15:57:42,372 - INFO - Found 24 listings for hyundai page 5
+2026-06-20 15:57:42,374 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:42,376 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:42,378 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:42,380 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:42,380 - INFO - Parsed 20 car records for hyundai page 5
+2026-06-20 15:57:42,381 - INFO - Scraped 20 car records for hyundai page 5
+2026-06-20 15:57:43,386 - INFO - Fetching cars list for brand=hyundai, page=6: https://avtoelon.uz/uz/avto/hyundai/?page=6
+2026-06-20 15:57:45,826 - INFO - Found 24 listings for hyundai page 6
+2026-06-20 15:57:45,828 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:45,830 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:45,832 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:45,834 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:45,834 - INFO - Parsed 20 car records for hyundai page 6
+2026-06-20 15:57:45,834 - INFO - Scraped 20 car records for hyundai page 6
+2026-06-20 15:57:46,839 - INFO - Fetching cars list for brand=hyundai, page=7: https://avtoelon.uz/uz/avto/hyundai/?page=7
+2026-06-20 15:57:49,252 - INFO - Found 24 listings for hyundai page 7
+2026-06-20 15:57:49,254 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:49,256 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:49,258 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:49,260 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:49,260 - INFO - Parsed 20 car records for hyundai page 7
+2026-06-20 15:57:49,260 - INFO - Scraped 20 car records for hyundai page 7
+2026-06-20 15:57:50,266 - INFO - Fetching cars list for brand=hyundai, page=8: https://avtoelon.uz/uz/avto/hyundai/?page=8
+2026-06-20 15:57:52,584 - INFO - Found 24 listings for hyundai page 8
+2026-06-20 15:57:52,586 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:52,587 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:52,589 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:52,591 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:52,591 - INFO - Parsed 20 car records for hyundai page 8
+2026-06-20 15:57:52,592 - INFO - Scraped 20 car records for hyundai page 8
+2026-06-20 15:57:53,597 - INFO - Fetching cars list for brand=hyundai, page=9: https://avtoelon.uz/uz/avto/hyundai/?page=9
+2026-06-20 15:57:56,093 - INFO - Found 24 listings for hyundai page 9
+2026-06-20 15:57:56,095 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:56,097 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:56,099 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:56,101 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:56,101 - INFO - Parsed 20 car records for hyundai page 9
+2026-06-20 15:57:56,102 - INFO - Scraped 20 car records for hyundai page 9
+2026-06-20 15:57:57,107 - INFO - Fetching cars list for brand=hyundai, page=10: https://avtoelon.uz/uz/avto/hyundai/?page=10
+2026-06-20 15:57:59,529 - INFO - Found 24 listings for hyundai page 10
+2026-06-20 15:57:59,531 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:59,533 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:59,535 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:59,537 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:57:59,537 - INFO - Parsed 20 car records for hyundai page 10
+2026-06-20 15:57:59,538 - INFO - Scraped 20 car records for hyundai page 10
+2026-06-20 15:58:00,543 - INFO - Fetching cars list for brand=hyundai, page=11: https://avtoelon.uz/uz/avto/hyundai/?page=11
+2026-06-20 15:58:03,052 - INFO - Found 24 listings for hyundai page 11
+2026-06-20 15:58:03,054 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:03,055 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:03,057 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:03,059 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:03,059 - INFO - Parsed 20 car records for hyundai page 11
+2026-06-20 15:58:03,060 - INFO - Scraped 20 car records for hyundai page 11
+2026-06-20 15:58:04,065 - INFO - Fetching cars list for brand=hyundai, page=12: https://avtoelon.uz/uz/avto/hyundai/?page=12
+2026-06-20 15:58:06,434 - INFO - Found 24 listings for hyundai page 12
+2026-06-20 15:58:06,436 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:06,438 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:06,439 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:06,442 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:06,442 - INFO - Parsed 20 car records for hyundai page 12
+2026-06-20 15:58:06,442 - INFO - Scraped 20 car records for hyundai page 12
+2026-06-20 15:58:07,447 - INFO - Fetching cars list for brand=hyundai, page=13: https://avtoelon.uz/uz/avto/hyundai/?page=13
+2026-06-20 15:58:09,801 - INFO - Found 24 listings for hyundai page 13
+2026-06-20 15:58:09,803 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:09,805 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:09,806 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:09,808 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:09,808 - INFO - Parsed 20 car records for hyundai page 13
+2026-06-20 15:58:09,809 - INFO - Scraped 20 car records for hyundai page 13
+2026-06-20 15:58:10,814 - INFO - Fetching cars list for brand=hyundai, page=14: https://avtoelon.uz/uz/avto/hyundai/?page=14
+2026-06-20 15:58:13,412 - INFO - Found 24 listings for hyundai page 14
+2026-06-20 15:58:13,414 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:13,416 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:13,418 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:13,420 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:13,420 - INFO - Parsed 20 car records for hyundai page 14
+2026-06-20 15:58:13,420 - INFO - Scraped 20 car records for hyundai page 14
+2026-06-20 15:58:14,425 - INFO - Fetching cars list for brand=hyundai, page=15: https://avtoelon.uz/uz/avto/hyundai/?page=15
+2026-06-20 15:58:16,894 - INFO - Found 24 listings for hyundai page 15
+2026-06-20 15:58:16,896 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:16,898 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:16,900 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:16,902 - WARNING - Skipping car entry with missing title link
+2026-06-20 15:58:16,902 - INFO - Parsed 20 car records for hyundai page 15
+2026-06-20 15:58:16,902 - INFO - Scraped 20 car records for hyundai page 15
+2026-06-20 15:58:17,919 - INFO - Saved 300 records to /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/hyundai.csv
+2026-06-20 15:58:17,919 - INFO - Scraping brand: chery
+2026-06-20 15:58:17,919 - INFO - Fetching cars list for brand=chery, page=1: https://avtoelon.uz/uz/avto/chery/?page=1
+2026-06-20 15:58:35,565 - ERROR - Request error for chery page 1: HTTPSConnectionPool(host='avtoelon.uz', port=443): Read timed out.
+2026-06-20 15:58:35,568 - INFO - Scraped 0 car records for chery page 1
+2026-06-20 15:58:35,568 - WARNING - No data returned for chery on page 1
+2026-06-20 15:58:36,569 - INFO - Fetching cars list for brand=chery, page=2: https://avtoelon.uz/uz/avto/chery/?page=2
+2026-06-20 15:59:06,582 - ERROR - Request error for chery page 2: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f98f910>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 15:59:06,584 - INFO - Scraped 0 car records for chery page 2
+2026-06-20 15:59:06,584 - WARNING - No data returned for chery on page 2
+2026-06-20 15:59:07,589 - INFO - Fetching cars list for brand=chery, page=3: https://avtoelon.uz/uz/avto/chery/?page=3
+2026-06-20 15:59:37,601 - ERROR - Request error for chery page 3: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc98130>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 15:59:37,601 - INFO - Scraped 0 car records for chery page 3
+2026-06-20 15:59:37,601 - WARNING - No data returned for chery on page 3
+2026-06-20 15:59:38,606 - INFO - Fetching cars list for brand=chery, page=4: https://avtoelon.uz/uz/avto/chery/?page=4
+2026-06-20 16:00:08,620 - ERROR - Request error for chery page 4: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f857a30>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:00:08,620 - INFO - Scraped 0 car records for chery page 4
+2026-06-20 16:00:08,620 - WARNING - No data returned for chery on page 4
+2026-06-20 16:00:09,626 - INFO - Fetching cars list for brand=chery, page=5: https://avtoelon.uz/uz/avto/chery/?page=5
+2026-06-20 16:00:39,639 - ERROR - Request error for chery page 5: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fab1d00>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:00:39,640 - INFO - Scraped 0 car records for chery page 5
+2026-06-20 16:00:39,640 - WARNING - No data returned for chery on page 5
+2026-06-20 16:00:40,644 - INFO - Fetching cars list for brand=chery, page=6: https://avtoelon.uz/uz/avto/chery/?page=6
+2026-06-20 16:01:10,658 - ERROR - Request error for chery page 6: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=6 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fab17f0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:01:10,659 - INFO - Scraped 0 car records for chery page 6
+2026-06-20 16:01:10,659 - WARNING - No data returned for chery on page 6
+2026-06-20 16:01:11,664 - INFO - Fetching cars list for brand=chery, page=7: https://avtoelon.uz/uz/avto/chery/?page=7
+2026-06-20 16:01:41,688 - ERROR - Request error for chery page 7: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=7 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f857a90>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:01:41,690 - INFO - Scraped 0 car records for chery page 7
+2026-06-20 16:01:41,690 - WARNING - No data returned for chery on page 7
+2026-06-20 16:01:42,694 - INFO - Fetching cars list for brand=chery, page=8: https://avtoelon.uz/uz/avto/chery/?page=8
+2026-06-20 16:02:12,717 - ERROR - Request error for chery page 8: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc98a00>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:02:12,718 - INFO - Scraped 0 car records for chery page 8
+2026-06-20 16:02:12,719 - WARNING - No data returned for chery on page 8
+2026-06-20 16:02:13,724 - INFO - Fetching cars list for brand=chery, page=9: https://avtoelon.uz/uz/avto/chery/?page=9
+2026-06-20 16:02:43,742 - ERROR - Request error for chery page 9: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc988e0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:02:43,742 - INFO - Scraped 0 car records for chery page 9
+2026-06-20 16:02:43,743 - WARNING - No data returned for chery on page 9
+2026-06-20 16:02:44,743 - INFO - Fetching cars list for brand=chery, page=10: https://avtoelon.uz/uz/avto/chery/?page=10
+2026-06-20 16:03:14,753 - ERROR - Request error for chery page 10: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fab1160>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:03:14,754 - INFO - Scraped 0 car records for chery page 10
+2026-06-20 16:03:14,754 - WARNING - No data returned for chery on page 10
+2026-06-20 16:03:15,759 - INFO - Fetching cars list for brand=chery, page=11: https://avtoelon.uz/uz/avto/chery/?page=11
+2026-06-20 16:03:45,773 - ERROR - Request error for chery page 11: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fdaef70>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:03:45,774 - INFO - Scraped 0 car records for chery page 11
+2026-06-20 16:03:45,774 - WARNING - No data returned for chery on page 11
+2026-06-20 16:03:46,780 - INFO - Fetching cars list for brand=chery, page=12: https://avtoelon.uz/uz/avto/chery/?page=12
+2026-06-20 16:04:16,794 - ERROR - Request error for chery page 12: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fdaedf0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:04:16,794 - INFO - Scraped 0 car records for chery page 12
+2026-06-20 16:04:16,794 - WARNING - No data returned for chery on page 12
+2026-06-20 16:04:17,796 - INFO - Fetching cars list for brand=chery, page=13: https://avtoelon.uz/uz/avto/chery/?page=13
+2026-06-20 16:04:47,823 - ERROR - Request error for chery page 13: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f98ffd0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:04:47,826 - INFO - Scraped 0 car records for chery page 13
+2026-06-20 16:04:47,827 - WARNING - No data returned for chery on page 13
+2026-06-20 16:04:48,832 - INFO - Fetching cars list for brand=chery, page=14: https://avtoelon.uz/uz/avto/chery/?page=14
+2026-06-20 16:05:18,855 - ERROR - Request error for chery page 14: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=14 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc98d00>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:05:18,857 - INFO - Scraped 0 car records for chery page 14
+2026-06-20 16:05:18,857 - WARNING - No data returned for chery on page 14
+2026-06-20 16:05:19,860 - INFO - Fetching cars list for brand=chery, page=15: https://avtoelon.uz/uz/avto/chery/?page=15
+2026-06-20 16:05:49,873 - ERROR - Request error for chery page 15: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/chery/?page=15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc98f70>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:05:49,874 - INFO - Scraped 0 car records for chery page 15
+2026-06-20 16:05:49,874 - WARNING - No data returned for chery on page 15
+2026-06-20 16:05:50,882 - WARNING - No records collected for brand chery; skipping CSV save
+2026-06-20 16:05:50,882 - INFO - Scraping brand: mercedes-benz
+2026-06-20 16:05:50,883 - INFO - Fetching cars list for brand=mercedes-benz, page=1: https://avtoelon.uz/uz/avto/mercedes-benz/?page=1
+2026-06-20 16:06:20,895 - ERROR - Request error for mercedes-benz page 1: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f8578b0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:06:20,896 - INFO - Scraped 0 car records for mercedes-benz page 1
+2026-06-20 16:06:20,896 - WARNING - No data returned for mercedes-benz on page 1
+2026-06-20 16:06:21,901 - INFO - Fetching cars list for brand=mercedes-benz, page=2: https://avtoelon.uz/uz/avto/mercedes-benz/?page=2
+2026-06-20 16:06:51,914 - ERROR - Request error for mercedes-benz page 2: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f9ac970>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:06:51,915 - INFO - Scraped 0 car records for mercedes-benz page 2
+2026-06-20 16:06:51,916 - WARNING - No data returned for mercedes-benz on page 2
+2026-06-20 16:06:52,917 - INFO - Fetching cars list for brand=mercedes-benz, page=3: https://avtoelon.uz/uz/avto/mercedes-benz/?page=3
+2026-06-20 16:15:44,902 - ERROR - Request error for mercedes-benz page 3: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f857c10>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:15:44,903 - INFO - Scraped 0 car records for mercedes-benz page 3
+2026-06-20 16:15:44,903 - WARNING - No data returned for mercedes-benz on page 3
+2026-06-20 16:15:45,908 - INFO - Fetching cars list for brand=mercedes-benz, page=4: https://avtoelon.uz/uz/avto/mercedes-benz/?page=4
+2026-06-20 16:16:15,924 - ERROR - Request error for mercedes-benz page 4: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f857130>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:16:15,925 - INFO - Scraped 0 car records for mercedes-benz page 4
+2026-06-20 16:16:15,925 - WARNING - No data returned for mercedes-benz on page 4
+2026-06-20 16:16:16,931 - INFO - Fetching cars list for brand=mercedes-benz, page=5: https://avtoelon.uz/uz/avto/mercedes-benz/?page=5
+2026-06-20 16:16:46,940 - ERROR - Request error for mercedes-benz page 5: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc982e0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:16:46,941 - INFO - Scraped 0 car records for mercedes-benz page 5
+2026-06-20 16:16:46,941 - WARNING - No data returned for mercedes-benz on page 5
+2026-06-20 16:16:47,941 - INFO - Fetching cars list for brand=mercedes-benz, page=6: https://avtoelon.uz/uz/avto/mercedes-benz/?page=6
+2026-06-20 16:17:17,950 - ERROR - Request error for mercedes-benz page 6: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=6 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f98f700>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:17:17,950 - INFO - Scraped 0 car records for mercedes-benz page 6
+2026-06-20 16:17:17,950 - WARNING - No data returned for mercedes-benz on page 6
+2026-06-20 16:17:18,955 - INFO - Fetching cars list for brand=mercedes-benz, page=7: https://avtoelon.uz/uz/avto/mercedes-benz/?page=7
+2026-06-20 16:17:48,971 - ERROR - Request error for mercedes-benz page 7: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=7 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fab1cd0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:17:48,971 - INFO - Scraped 0 car records for mercedes-benz page 7
+2026-06-20 16:17:48,972 - WARNING - No data returned for mercedes-benz on page 7
+2026-06-20 16:17:49,974 - INFO - Fetching cars list for brand=mercedes-benz, page=8: https://avtoelon.uz/uz/avto/mercedes-benz/?page=8
+2026-06-20 16:18:19,988 - ERROR - Request error for mercedes-benz page 8: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f9ac0a0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:18:19,991 - INFO - Scraped 0 car records for mercedes-benz page 8
+2026-06-20 16:18:19,991 - WARNING - No data returned for mercedes-benz on page 8
+2026-06-20 16:18:20,997 - INFO - Fetching cars list for brand=mercedes-benz, page=9: https://avtoelon.uz/uz/avto/mercedes-benz/?page=9
+2026-06-20 16:18:51,019 - ERROR - Request error for mercedes-benz page 9: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fab18e0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:18:51,021 - INFO - Scraped 0 car records for mercedes-benz page 9
+2026-06-20 16:18:51,021 - WARNING - No data returned for mercedes-benz on page 9
+2026-06-20 16:18:52,026 - INFO - Fetching cars list for brand=mercedes-benz, page=10: https://avtoelon.uz/uz/avto/mercedes-benz/?page=10
+2026-06-20 16:19:22,042 - ERROR - Request error for mercedes-benz page 10: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f98f880>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:19:22,044 - INFO - Scraped 0 car records for mercedes-benz page 10
+2026-06-20 16:19:22,044 - WARNING - No data returned for mercedes-benz on page 10
+2026-06-20 16:19:23,050 - INFO - Fetching cars list for brand=mercedes-benz, page=11: https://avtoelon.uz/uz/avto/mercedes-benz/?page=11
+2026-06-20 16:19:53,069 - ERROR - Request error for mercedes-benz page 11: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10fc98a30>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:19:53,072 - INFO - Scraped 0 car records for mercedes-benz page 11
+2026-06-20 16:19:53,072 - WARNING - No data returned for mercedes-benz on page 11
+2026-06-20 16:19:54,077 - INFO - Fetching cars list for brand=mercedes-benz, page=12: https://avtoelon.uz/uz/avto/mercedes-benz/?page=12
+2026-06-20 16:20:24,101 - ERROR - Request error for mercedes-benz page 12: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f9ac340>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:20:24,103 - INFO - Scraped 0 car records for mercedes-benz page 12
+2026-06-20 16:20:24,103 - WARNING - No data returned for mercedes-benz on page 12
+2026-06-20 16:20:25,109 - INFO - Fetching cars list for brand=mercedes-benz, page=13: https://avtoelon.uz/uz/avto/mercedes-benz/?page=13
+2026-06-20 16:20:55,125 - ERROR - Request error for mercedes-benz page 13: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f9acfa0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:20:55,127 - INFO - Scraped 0 car records for mercedes-benz page 13
+2026-06-20 16:20:55,127 - WARNING - No data returned for mercedes-benz on page 13
+2026-06-20 16:20:56,132 - INFO - Fetching cars list for brand=mercedes-benz, page=14: https://avtoelon.uz/uz/avto/mercedes-benz/?page=14
+2026-06-20 16:21:26,145 - ERROR - Request error for mercedes-benz page 14: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=14 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f857850>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:21:26,146 - INFO - Scraped 0 car records for mercedes-benz page 14
+2026-06-20 16:21:26,146 - WARNING - No data returned for mercedes-benz on page 14
+2026-06-20 16:21:27,147 - INFO - Fetching cars list for brand=mercedes-benz, page=15: https://avtoelon.uz/uz/avto/mercedes-benz/?page=15
+2026-06-20 16:21:57,161 - ERROR - Request error for mercedes-benz page 15: HTTPSConnectionPool(host='avtoelon.uz', port=443): Max retries exceeded with url: /uz/avto/mercedes-benz/?page=15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='avtoelon.uz', port=443) at 0x10f857ee0>, 'Connection to avtoelon.uz timed out. (connect timeout=15)'))
+2026-06-20 16:21:57,162 - INFO - Scraped 0 car records for mercedes-benz page 15
+2026-06-20 16:21:57,162 - WARNING - No data returned for mercedes-benz on page 15
+2026-06-20 16:21:58,168 - WARNING - No records collected for brand mercedes-benz; skipping CSV save
+2026-06-20 16:21:58,169 - INFO - Starting merge of brand CSV files
+2026-06-20 16:21:58,169 - INFO - Loading /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/chevrolet.csv
+2026-06-20 16:21:58,200 - INFO - Loading /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/daewoo.csv
+2026-06-20 16:21:58,203 - INFO - Loading /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/kia.csv
+2026-06-20 16:21:58,205 - INFO - Loading /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/byd.csv
+2026-06-20 16:21:58,208 - INFO - Loading /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/hyundai.csv
+2026-06-20 16:21:58,209 - WARNING - CSV file not found: /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/chery.csv
+2026-06-20 16:21:58,209 - WARNING - CSV file not found: /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/brands/mercedes-benz.csv
+2026-06-20 16:21:58,219 - INFO - Merged 5 files into /Users/asadbek/Desktop/machine-learning/modular_programming/car_model/data/merged/all_brands.csv with 1500 rows
